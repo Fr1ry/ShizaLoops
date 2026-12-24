@@ -1,0 +1,3326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/png;base64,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">
+<title>ShizaLoops</title>
+<meta name="claude:search" content="ShizaLoops is a small dark browser music sequencer, like a mini DAW. See every instrument on a scrolling arrangement timeline, tap one to edit its piano roll, shape a simple synth, add reverb, delay, EQ and filters, pinch to zoom, mix in a slide-out mixer, stretch notes, store sound presets, save the project and export audio.">
+<style>
+  :root {
+    --bg: #0B0E14;
+    --panel: #161B26;
+    --line: #262F40;
+    --beat: #344360;
+    --text: #E6EDF3;
+    --muted: #8B949E;
+    --play: #2F81F7;
+    --stop: #5C6BC0;
+    --solo: #00E5FF;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    padding: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; }
+  .byline { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  button {
+    border: 0;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  #playBtn { width: 100%; height: 64px; font-size: 22px; background: var(--play); color: #ffffff; }
+  #playBtn.playing { background: var(--stop); }
+  #status { text-align: center; color: var(--muted); font-size: 14px; margin: 8px 0; }
+  .slider { display: grid; grid-template-columns: 82px 1fr 48px; align-items: center; gap: 8px; font-size: 14px; }
+  .slider input { width: 100%; height: 36px; accent-color: var(--play); }
+  .slider output { text-align: right; color: var(--muted); }
+
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .gray { height: 44px; padding: 0 16px; background: var(--line); color: var(--text); }
+  .tabs, #picker { display: flex; gap: 8px; margin-bottom: 12px; }
+  .tabs button, #picker button { flex: 1; height: 44px; background: var(--line); color: var(--text); }
+  .tabs button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+  #picker button[aria-pressed="true"] { background: var(--color); color: #0B0E14; }
+
+  .view { overflow-x: auto; touch-action: pan-x pan-y; }
+  .studio { display: flex; align-items: flex-start; padding: 8px; }
+  #inst { width: 112px; flex: none; margin-right: 6px; }
+  .spacer { height: 26px; }
+  .inst { display: flex; height: 44px; margin-bottom: 4px; border-radius: 8px; overflow: hidden; background: var(--line); border-left: 4px solid var(--color); }
+  .inst.active { background: var(--beat); box-shadow: inset 0 0 0 1px var(--color); }
+  .inst button { background: none; color: var(--text); border-radius: 0; }
+  .inst .pick { flex: 1; min-width: 0; padding: 0 4px; text-align: left; font-size: 12px; line-height: 1.2; overflow: hidden; }
+  .inst .del, .inst .ren { width: 26px; flex: none; padding: 0; color: var(--muted); }
+  .inst .pick { overflow-wrap: anywhere; }
+  .inst .del.sure { background: var(--stop); color: #ffffff; }
+  #addBtn { width: 100%; height: 40px; font-size: 22px; }
+  .view { flex: 1; min-width: 0; }
+  .lane { position: relative; width: max-content; }
+  .playhead { display: none; position: absolute; top: 0; bottom: 0; left: 0; width: 3px; background: #fff; pointer-events: none; }
+  .num { height: 18px; }
+  #grid { width: max-content; }
+  .ruler {
+    position: relative; height: 22px; margin-bottom: 4px;
+    width: calc(var(--steps, 64) * var(--p, 38px));
+    background:
+      repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px calc(4 * var(--p, 38px))) left bottom / 100% 9px no-repeat,
+      repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px var(--p, 38px)) left bottom / 100% 4px no-repeat;
+  }
+  .ruler.sparse {
+    background: repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px calc(4 * var(--p, 38px))) left bottom / 100% 9px no-repeat;
+  }
+  .ruler span { position: absolute; top: 0; left: calc(var(--at) * var(--p, 38px) + 2px); font-size: 11px; line-height: 12px; color: var(--muted); }
+  .laneRow {
+    display: block; position: relative; overflow: hidden; padding: 0;
+    height: 44px; margin-bottom: 4px; border-radius: 6px;
+    width: calc(var(--steps, 64) * var(--p, 38px));
+    background: #121722;
+  }
+  .laneRow:nth-of-type(even) { background: #171E2B; }
+  .laneRow i { position: absolute; left: calc(var(--at) * var(--p, 38px)); width: max(2px, calc(var(--len) * var(--p, 38px) - 2px)); border-radius: 2px; background: var(--color); }
+  .mini { height: 4px; }
+  .hit { bottom: 1px; height: 5px; }
+  .editbar { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  #bpmRow { grid-template-columns: 82px 1fr 76px; }
+  #bpmInput { text-align: center; font: inherit; font-size: 16px; background: var(--line); color: var(--text); border: 1px solid var(--muted); border-radius: 8px; }
+  .editbar b { flex: 1; }
+  #editPlay.playing { background: var(--stop); color: #ffffff; }
+  .editbar b { min-width: 0; overflow-wrap: anywhere; }
+  .ver { font-size: 14px; font-weight: 400; color: var(--muted); }
+  .head .mute, .head .solo { width: 54px; }
+  .head .fxBtn { width: 46px; height: 44px; padding: 0; border: 1px solid var(--color); }
+  .presets { grid-column: 1 / -1; }
+  .presets summary, .fxcard summary { padding: 8px 0; color: var(--muted); cursor: pointer; }
+  .fxhead { display: flex; justify-content: space-between; align-items: center; }
+  .power { min-width: 72px; height: 36px; background: var(--line); color: var(--muted); }
+  .power[aria-pressed="true"] { background: var(--color); color: #0B0E14; }
+  .fxcard .slider { grid-template-columns: 82px 1fr 68px; }
+  .fxcard.off .slider, .fxcard.off .modes { opacity: .4; }
+  .fxhead b { flex: 1; }
+  .remove { width: 40px; height: 36px; padding: 0; margin-left: 8px; }
+  .library { grid-column: 1 / -1; display: grid; gap: 8px; }
+  .library button { height: 44px; }
+  .library div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .library div[hidden] { display: none; }
+  #renameModal { position: fixed; inset: 0; z-index: 11; display: flex; justify-content: center; align-items: flex-start; padding: 18vh 16px 0; background: rgba(0,0,0,.75); }
+  #renameModal[hidden] { display: none; }
+  #renameModal .panel { width: 100%; max-width: 360px; }
+  #renameInput { width: 100%; height: 48px; margin: 10px 0; padding: 0 12px; font: inherit; font-size: 18px; background: var(--line); color: var(--text); border: 1px solid var(--muted); border-radius: 10px; }
+  #roll {
+    display: grid;
+    grid-template-columns: 38px repeat(var(--steps, 64), var(--cw, 34px));
+    gap: 4px;
+    width: max-content;
+  }
+  .label {
+    position: sticky; left: 0; z-index: 1;
+    background: var(--panel);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 14px;
+  }
+  .label.black { color: var(--muted); }
+  .num { text-align: center; font-size: 11px; color: var(--muted); border-radius: 4px; }
+  .num.now { background: var(--text); color: var(--bg); }
+  .cell { height: 44px; min-width: 0; padding: 0; border-radius: 6px; background: var(--line); }
+  #roll .cell { height: 30px; }
+  .cell.black { background: #121722; }
+  .cell.beat { background: var(--beat); }
+  .cell.on { background: var(--color); }
+  .cell.now { box-shadow: inset 0 0 0 2px var(--text); }
+
+  select { width: 100%; height: 40px; margin-bottom: 8px; background: var(--line); color: var(--text); border: 0; border-radius: 10px; font: inherit; padding: 0 8px; }
+
+  #drawer .top { align-items: center; margin-bottom: 12px; }
+
+  .track { border-left: 5px solid var(--color); }
+  .head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .name { flex: 1; font-weight: 700; }
+  .name small { display: block; color: var(--muted); font-weight: 400; }
+  .track .name, .track .slider { transition: opacity .15s; }
+  .track.silent .name, .track.silent .slider { opacity: .4; }
+  .mute, .solo { width: 64px; height: 44px; background: var(--line); color: var(--text); }
+  .mute[aria-pressed="true"] { background: var(--stop); color: #ffffff; }
+  .solo[aria-pressed="true"] { background: var(--solo); color: #0B0E14; }
+  .fx { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+  .fx button { font-size: 14px; padding: 0 6px; }
+  #fxModal {
+    position: fixed; inset: 0; z-index: 10; display: flex;
+    background: rgba(0,0,0,.75);
+    padding: calc(8px + env(safe-area-inset-top, 0px)) 8px calc(8px + env(safe-area-inset-bottom, 0px));
+  }
+  #fxModal[hidden] { display: none; }
+  #fxBox {
+    flex: 1; max-width: 720px; margin: 0 auto; overflow-y: auto;
+    padding: 0 12px 12px; background: var(--bg);
+    border: 2px solid var(--color); border-radius: 16px;
+  }
+  #fxBox .top { align-items: center; position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 10px 0; }
+  #fxBody { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 12px; }
+  #fxBody .panel { margin: 0; scroll-margin-top: 70px; }
+  #fxBody > .presetBar { grid-column: 1 / -1; }
+  .big output { font-size: 22px; font-weight: 700; }
+  .big input { touch-action: pan-y; }
+  .presetBar { display: grid; gap: 8px; margin-bottom: 8px; }
+  .presetBar input, .presetBar select { width: 100%; height: 44px; margin: 0; padding: 0 10px; background: var(--line); color: var(--text); border: 0; border-radius: 10px; font: inherit; }
+  #roll .cell { position: relative; }
+  #roll .cell.on { touch-action: none; }
+  #roll .cell.cont { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+  #roll .cell.tie { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+  #roll .cell.tie::after { content: ''; position: absolute; top: 0; bottom: 0; left: 100%; width: 4px; background: var(--color); }
+  #roll .cell.end::after { content: ''; position: absolute; top: 7px; bottom: 7px; right: 3px; width: 4px; border-radius: 2px; background: rgba(0,0,0,.45); }
+  .big { margin-top: 20px; }
+  .big div { display: flex; justify-content: space-between; font-size: 18px; }
+  .big input { width: 100%; height: 48px; -webkit-appearance: none; appearance: none; background: transparent; }
+  .big input::-webkit-slider-runnable-track { height: 10px; border-radius: 5px; background: var(--line); }
+  .big input::-webkit-slider-thumb { -webkit-appearance: none; width: 34px; height: 34px; margin-top: -12px; border-radius: 50%; background: var(--color); }
+  .track .slider { grid-template-columns: 82px 1fr 68px; }
+  .modes { display: flex; gap: 8px; margin: 4px 0; }
+  .modes button { flex: 1; height: 40px; background: var(--line); color: var(--text); }
+  .modes button[aria-pressed="true"] { background: var(--color); color: #0B0E14; }
+  .actions { display: flex; gap: 8px; margin-bottom: 8px; }
+  .actions button { flex: 1; padding: 0 6px; font-size: 14px; }
+  #againBtn { width: 100%; margin-bottom: 8px; }
+  #errorBox {
+    display: none;
+    padding: 12px;
+    border: 1px solid var(--stop);
+    border-radius: 10px;
+    color: var(--stop);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .top { gap: 8px; position: relative; }
+  .title { flex: 1; min-width: 0; }
+  h1 { font-size: 22px; }
+  #menu { position: absolute; top: 48px; right: 0; z-index: 4; display: grid; min-width: 220px; background: #1E2533; border: 1px solid #00C2FF; border-radius: 12px; overflow: hidden; }
+  #menu[hidden] { display: none; }
+  #menu button { height: 48px; background: none; color: var(--text); text-align: left; padding: 0 16px; }
+  button:disabled { opacity: .35; }
+  .bar { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 6px; font-size: 14px; }
+  .bar input { width: 72px; height: 36px; text-align: center; font: inherit; font-size: 16px; background: #1E2533; color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
+  #playBtn { width: 140px; height: 46px; font-size: 18px; background: linear-gradient(135deg, #2F81F7, #00C2FF); color: #fff; }
+  #playBtn.playing, #editPlay.playing { background: #1E2533; color: #00C2FF; box-shadow: inset 0 0 0 2px #00C2FF; }
+  #loopBtn { height: 46px; }
+  #loopBtn[aria-pressed="true"], #selBtn[aria-pressed="true"] { background: #00E5FF; color: #0B0E14; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+  .tools button { height: 36px; padding: 0 10px; font-size: 14px; }
+  #roll .cell.sel, #roll .cell.sel.tie::after { background: #E6EDF3; }
+  .num.cursor { background: #00C2FF; color: #0B0E14; }
+  .band { display: none; position: absolute; bottom: 0; height: 4px; background: #00E5FF; left: calc(var(--ls) * var(--p, 38px)); width: calc(var(--ll) * var(--p, 38px)); }
+  .looping .band { display: block; }
+  .dup { width: 100%; height: 36px; margin-top: 8px; }
+  /* ----- 0.3: экран целиком, компактный верх ----- */
+  html, body { height: 100%; }
+  body { padding: 6px; }
+  main { height: 100%; display: flex; flex-direction: column; overflow-y: auto; }
+  main > .top { flex: none; align-items: center; gap: 6px; margin-bottom: 4px; }
+  main > .top img { width: 32px; height: 32px; }
+  main > .top .gray { height: 36px; padding: 0 12px; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 6px; }
+  h1 { font-size: 18px; }
+  .ver { font-size: 12px; }
+  .byline { margin: 0; font-size: 11px; }
+  #menu { top: 40px; }
+  #home { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  #home[hidden] { display: none; }
+  #home > .panel { flex: none; padding: 6px; margin-bottom: 6px; }
+  #home > .studio { flex: 1; min-height: 120px; margin-bottom: 0; overflow-y: auto; align-items: flex-start; }
+  .studio .view { min-height: 100%; display: flex; flex-direction: column; align-items: flex-start; }
+  .studio .lane { flex: 1 0 auto; }
+  #editor { flex: 1; min-height: 0; overflow-y: auto; }
+  .bar { gap: 6px; margin-bottom: 4px; }
+  .bar input { width: 64px; height: 30px; }
+  .bar .undoBtn, .bar .redoBtn { width: 36px; height: 38px; padding: 0; }
+  #playBtn { width: 92px; height: 38px; font-size: 16px; }
+  #loopBtn { height: 38px; padding: 0 10px; }
+  #settingsBtn { width: 40px; height: 38px; padding: 0; }
+  #status { margin: 0; font-size: 12px; }
+  #settings { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .25s, visibility .25s; }
+  #settings > div { min-height: 0; overflow: hidden; }
+  #settings.open { grid-template-rows: 1fr; visibility: visible; }
+  #settings .slider input { height: 32px; }
+  #bpmRow { grid-template-columns: 82px 90px; padding-top: 4px; }
+  /* ----- 0.4 ----- */
+  .laneRow, .inst { height: 72px; }
+  .inst { flex-wrap: wrap; }
+  .inst .pick { flex: 0 0 100%; height: 40px; }
+  .inst .ren, .inst .del { flex: 1; height: 32px; }
+  #inst { width: 96px; }
+  .mini { height: 5px; }
+  .wave { position: absolute; }
+  #sheet { position: fixed; inset: 0; z-index: 8; display: flex; align-items: flex-end; background: rgba(0,0,0,.6); }
+  #sheet[hidden] { display: none; }
+  #sheet .panel { width: 100%; max-width: 720px; margin: 0 auto; display: grid; gap: 8px; border-radius: 16px 16px 0 0; padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)); animation: up .25s; }
+  #sheet .panel > button { height: 48px; }
+  .sheetHead { display: flex; justify-content: space-between; align-items: center; }
+  @keyframes up { from { transform: translateY(100%); } }
+  #editor:not([data-type="audio"]) #clipBox { display: none; }
+  #editor[data-type="audio"] .tools, #editor[data-type="audio"] #rollPanel, #editor[data-type="audio"] #synth, #editor[data-type="drum"] #synth { display: none; }
+  #clipAt { width: 80px; height: 40px; margin-left: 8px; font: inherit; background: var(--line); color: var(--text); border: 1px solid var(--muted); border-radius: 8px; text-align: center; }
+  /* ----- 0.4.5 ----- */
+  .spacer { height: 26px; }
+  .spacer button { display: block; width: 100%; height: 24px; padding: 0; font-size: 12px; border-radius: 6px; }
+  #tracks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0 12px; }
+  .dup.sure { background: var(--stop); color: #fff; }
+  /* ----- 0.7.9: микшер и ручка в одном контейнере ----- */
+  main { padding-left: 22px; }   /* место под ручку у левого края */
+  #drawer {
+    position: fixed; top: 0; bottom: 0; left: 0; width: 100%; z-index: 6; display: flex;
+    transform: translateX(calc(-100% + 26px));   /* закрыто: видна только ручка */
+    transition: transform .3s ease;
+  }
+  #drawer.open { transform: translateX(0); }
+  #drawer.dragging { transition: none; }
+  #mixerPanel {
+    flex: 1; min-width: 0; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y;
+    background: var(--bg);
+    padding: calc(12px + env(safe-area-inset-top, 0px)) 10px calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  #mixerHandle {
+    flex: 0 0 26px; padding: 0; touch-action: none; user-select: none; cursor: grab;
+    border-radius: 0 10px 10px 0; border: 1px solid #24516a; color: #00C2FF;
+    background: linear-gradient(180deg, #1c2b3b, #101722); font-size: 24px;
+  }
+  /* ----- 0.6 ----- */
+  #loader { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; background: #0B0E14; animation: bye .4s .7s forwards; }
+  #loader i { width: 46px; height: 46px; border: 5px solid #1E2533; border-top-color: #00C2FF; border-radius: 50%; animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes bye { to { opacity: 0; visibility: hidden; } }
+  .laneRow, .inst { height: 84px; }
+  .inst .pick { height: 50px; }
+  #playBtn { width: 46px; height: 46px; padding: 0; font-size: 20px; }
+  .playhead { display: block; }
+  .playhead::before { content: ''; position: absolute; top: 0; left: -8px; border: 9.5px solid transparent; border-top-color: #fff; }
+  .ruler, #roll .num { touch-action: none; }
+  .presetRow button { height: 34px; padding: 0 10px; font-size: 13px; }
+  .trash { width: 34px; height: 34px; padding: 6px; background: none; color: #ff5c6c; }
+  .trash svg { width: 100%; height: 100%; }
+  .trash.sure { background: #ff5c6c; color: #fff; }
+  .tiles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+  .tile { display: grid; justify-items: center; gap: 4px; padding: 10px; background: var(--panel); color: var(--text); border: 1px solid var(--color); }
+  .tile .icon { font-size: 30px; }
+  .tile .knobs { width: 76px; height: 24px; background: radial-gradient(circle, #00C2FF 0 3px, #1E2533 4px 10px, #2F81F7 11px 12px, transparent 13px) 0 0 / 25px 24px; }
+  .tile small { color: var(--muted); }
+  .wide { grid-column: 1 / -1; height: 44px; }
+  .library summary { padding: 10px; text-align: center; background: var(--line); border-radius: 10px; font-weight: 700; }
+  #keySel { width: auto; margin: 0 0 8px; }
+  .cell.out:not(.on) { opacity: .3; }
+  .label.out { opacity: .35; }
+  #editor[data-type="audio"] #keySel, #editor[data-type="drum"] #keySel { display: none; }
+  #clipWave { display: flex; align-items: center; gap: 1px; height: 60px; margin: 10px 0; }
+  #clipWave i { flex: 1; background: #00C2FF; }
+  #clipWave i.cut { opacity: .2; }
+  /* ----- 0.7 ----- */
+  #loader { animation: bye .5s 2.4s forwards; }
+  #loader svg { width: min(82vw, 360px); height: auto; }
+  .eq rect { transform-box: fill-box; transform-origin: bottom; animation: eq .7s ease-in-out infinite alternate; }
+  .eq rect:nth-child(2n) { animation-duration: .5s; animation-delay: -.3s; }
+  .eq rect:nth-child(3n) { animation-duration: .9s; animation-delay: -.6s; }
+  @keyframes eq { from { transform: scaleY(.35); } to { transform: scaleY(1.08); } }
+  .knob { transform-origin: 320px 358px; animation: spin 1.6s linear infinite; }
+  .brand { stroke-dasharray: 160; stroke-dashoffset: 160; fill-opacity: 0; animation: ink 1.9s .2s forwards; }
+  @keyframes ink { 60% { fill-opacity: 0; } 100% { stroke-dashoffset: 0; fill-opacity: 1; } }
+  #transport { display: grid; grid-template-columns: 1fr 46px 1fr; align-items: center; gap: 18px; }
+  #transport > div { display: flex; justify-content: flex-end; gap: 10px; }
+  #transport .undoBtn, #transport .redoBtn, #transport #settingsBtn { width: 46px; height: 46px; margin: 0; padding: 0; }
+  #transport #settingsBtn { justify-self: start; }
+  #playBtn { display: grid; place-items: center; margin: 0; }
+  #drawer .top span { display: flex; gap: 18px; }
+  #bpmRow, #lenRow { grid-template-columns: 100px 90px; }
+  #lengthInput { text-align: center; font: inherit; font-size: 16px; background: var(--line); color: var(--text); border: 1px solid var(--muted); border-radius: 8px; }
+  /* ручка только напротив таймлайна; пустое место над и под ней не мешает нажатиям */
+  #drawer { pointer-events: none; }
+  #mixerPanel, #mixerHandle { pointer-events: auto; }
+  #drawer.open, #drawer.dragging { pointer-events: auto; background: var(--bg); }
+  #mixerHandle { align-self: flex-start; }
+  /* ----- 0.7.9 ----- */
+  main { padding-left: 0; }
+  #home > .studio { padding-left: 28px; }
+  /* микшер всегда полной ширины, двигается только transform */
+  #drawer { background: transparent; transition: transform .3s ease, background-color 0s .3s; }
+  #drawer.open, #drawer.dragging { background: var(--bg); }
+  #drawer.open { transition: transform .3s ease; }
+  #drawer.dragging { transition: none; }
+  #editor:not([hidden]) ~ #drawer:not(.open) { display: none; }
+  #mixerPanel { flex: 1 1 0; min-width: 0; overflow-x: hidden; padding-left: 0; padding-right: 0; }
+  #mixerPanel > * { width: calc(100vw - 76px); margin-left: 10px; }
+  /* микшер во всю ширину, растёт только ручка: 26px закрыто, 56px открыто */
+  #drawer { transform: translateX(-100%); overflow: visible; }
+  #mixerHandle { position: absolute; left: 100%; top: var(--ht, 130px); width: 26px; height: var(--hh, 60%); margin: 0; transition: left .3s ease, width .3s ease; }
+  #drawer.open #mixerHandle { left: calc(100% - 56px); width: 56px; }
+  #drawer.dragging #mixerHandle { transition: none; }
+  .head { gap: 6px; }
+  .head .name { flex: 1; min-width: 0; }
+  .head:has(.mute) { flex-wrap: wrap; }
+  .head:has(.mute) .name { flex-basis: 100%; }
+  .head .fxBtn { margin-left: auto; }
+  .name span, .pick span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-overflow: ellipsis; overflow-wrap: anywhere; }
+  .head .mute, .head .solo { width: 44px; padding: 0; font-size: 12px; }
+  .head .fxBtn { width: 38px; }
+  .trash { width: 32px; }
+  .dupIcon { width: 36px; height: 44px; padding: 6px; flex: none; }
+  .dupIcon svg { width: 100%; height: 100%; }
+  #playBtn, #editPlay, .undoBtn, .redoBtn, #settingsBtn { font-size: 0 !important; display: flex !important; align-items: center; justify-content: center; transform: none !important; }
+  #playBtn::before, #editPlay::before, .undoBtn::before, .redoBtn::before, #settingsBtn::before { content: ''; width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+  #transport, #transport > div { align-items: center; }
+  #transport button { margin: 0 !important; height: 46px !important; }
+  #playBtn, #editPlay { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M8%206v12l10-6z%27%20fill%3D%27black%27%20stroke-width%3D%274%27/%3E%3C/svg%3E"); }
+  #playBtn.playing, #editPlay.playing { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%276%27%20y%3D%276%27%20width%3D%2712%27%20height%3D%2712%27%20rx%3D%273%27%20fill%3D%27black%27/%3E%3C/svg%3E"); }
+  .undoBtn { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M10%206l-6%206%206%206M4%2012h16%27/%3E%3C/svg%3E"); }
+  .redoBtn { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M14%206l6%206-6%206M20%2012H4%27/%3E%3C/svg%3E"); }
+  #settingsBtn { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M6%209l6%206%206-6%27/%3E%3C/svg%3E"); }
+  #settingsBtn[aria-expanded="true"]::before { transform: rotate(180deg); }
+  .ruler, .num { user-select: none; -webkit-user-select: none; }
+  .tiles { grid-template-columns: 1fr; }
+  .cellFx { display: flex; gap: 6px; }
+  .cellFx .tile { flex: 1; display: flex; align-items: center; justify-content: flex-start; gap: 10px; }
+  .cellFx .tile small:last-child { margin-left: auto; }
+  .arrows { display: grid; gap: 4px; }
+  .arrows button { width: 44px; height: 32px; padding: 0; }
+  #sheet.closing { transition: background .25s; background: transparent; pointer-events: none; }
+  #sheet.closing .panel { animation: down .25s ease forwards; }
+  @keyframes down { to { transform: translateY(100%); } }
+  #start, #busy { position: fixed; inset: 0; z-index: 25; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; background: #0B0E14; }
+  #start[hidden], #busy[hidden] { display: none; }
+  #start button { width: min(100%, 340px); height: 64px; font-size: 18px; background: #1E2533; color: var(--text); border: 2px solid #00C2FF; }
+  #start #startNew { background: linear-gradient(135deg, #2F81F7, #00C2FF); border: 0; color: #fff; }
+  #start button[hidden] { display: none; }
+  #busy i { width: 46px; height: 46px; border: 5px solid #1E2533; border-top-color: #00C2FF; border-radius: 50%; animation: spin .8s linear infinite; }
+  /* ----- 0.8 ----- */
+  #mixerHandle { transition: left .3s, top .3s, height .3s; }
+  #drawer.open #mixerHandle { left: calc(100% - 26px); width: 26px; top: 0; height: 100%; }
+  #mixerPanel > * { width: calc(100vw - 46px); }
+  #loader svg > g > :not(.eq):not(text), #loader svg > rect { animation: show .5s both; }
+  @keyframes show { from { opacity: 0; } }
+  .eq rect { animation: grow .5s .3s both, eq .6s .8s ease-in-out infinite alternate; }
+  @keyframes grow { from { transform: scaleY(0); } }
+  .brand { stroke: none; fill-opacity: 1; stroke-dasharray: none; animation: wipe 1.3s .5s both; }
+  @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  #start button:active, #start button.pressed { filter: brightness(.55); }
+  .modesBar { display: flex; gap: 8px; margin-bottom: 8px; }
+  .modesBar > * { flex: 1; min-width: 0; height: 38px; }
+  #editor select.pick2 { margin: 0; }
+  #rollView { max-height: 52vh; overflow: auto; }
+  #roll .num { position: sticky; top: 0; z-index: 2; background: var(--panel); }
+  #roll .num.cursor { background: #00C2FF; }
+  #playArea { display: none; }
+  #editor.keys #playArea { display: block; }
+  #editor.keys #rollPanel, #editor.keys .tools, #editor[data-type="audio"] #modeBar, #editor[data-type="audio"] #playArea, #editor:not([data-type="drum"]) #drumTpl, #editor:not([data-type="midi"]) #synthPreset { display: none; }
+  #piano { display: flex; overflow-x: auto; padding-bottom: 14px; }
+  #piano button { flex: 0 0 44px; height: 170px; border-radius: 0 0 8px 8px; background: #E6EDF3; color: #0B0E14; border: 1px solid #0B0E14; align-self: flex-start; display: flex; align-items: flex-end; justify-content: center; padding: 0 0 6px; font-size: 11px; touch-action: pan-x; }
+  #piano button.black { flex-basis: 30px; height: 105px; margin: 0 -15px; z-index: 1; background: #1E2533; color: #E6EDF3; }
+  #pads { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  #pads button { height: 84px; font-size: 18px; background: #1E2533; color: var(--text); border: 2px solid var(--color); touch-action: none; }
+  #piano button:active, #pads button:active { background: #00C2FF; color: #0B0E14; }
+  .meter { height: 10px; margin-top: 8px; border-radius: 5px; background: #0B0E14; overflow: hidden; }
+  .meter i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #2F81F7, #00E5FF); }
+  .clipLamp { float: right; font-size: 11px; font-weight: 700; color: #344360; }
+  .clipLamp.on { color: #ff3b4e; }
+  /* ----- 0.8.9 ----- */
+  #loader { animation: bye .5s 3.4s forwards; }
+  #loader svg .device { transform-box: fill-box; transform-origin: center bottom; animation: build .9s cubic-bezier(.2,.8,.3,1.1) both; }
+  @keyframes build { from { opacity: 0; transform: scale(.2); } }
+  #loader .slide { animation: slide 1.4s .9s ease-in-out infinite alternate both; }
+  @keyframes slide { 0% { transform: translateX(0); } 50% { transform: translateX(-100px); } 100% { transform: translateX(60px); } }
+  #loader .fill { transform-box: fill-box; transform-origin: left; animation: fill 1.4s .9s ease-in-out infinite alternate both; }
+  @keyframes fill { 0% { transform: scaleX(1); } 50% { transform: scaleX(.35); } 100% { transform: scaleX(1.39); } }
+  #loader .knob { animation: knob 1.3s .9s ease-in-out infinite alternate both; }
+  @keyframes knob { 0% { transform: rotate(0); } 25% { transform: rotate(40deg); } 100% { transform: rotate(-160deg); } }
+  #loader .eq rect { animation: grow .6s 1s both, live .9s 1.6s ease-in-out infinite; }
+  #loader .eq rect:nth-child(2n) { animation-delay: 1.15s, 1.75s; }
+  #loader .eq rect:nth-child(3n) { animation-delay: 1.3s, 1.9s; }
+  @keyframes live { 50% { transform: scaleY(.5); } }
+  #loader .brand { animation: wipe 1s 1.3s both; }
+  #toast { position: fixed; left: 16px; right: 16px; bottom: 24px; z-index: 40; padding: 14px; border-radius: 12px; background: #1E2533; border: 2px solid #00C2FF; text-align: center; }
+  #toast[hidden] { display: none; }
+  .clip { position: absolute; top: 0; bottom: 0; left: calc(var(--at) * var(--p, 38px)); width: calc(var(--len) * var(--p, 38px)); border: 1px solid var(--color); border-radius: 6px; touch-action: none; z-index: 1; }
+  #takes { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  #takes button, .takeBtn { height: 40px; padding: 0 12px; }
+  #takes button[aria-pressed="true"] { background: #00C2FF; color: #0B0E14; }
+  .hint { display: none; margin: 2px 0 8px; font-size: 12px; color: var(--muted); }
+  .help .hint { display: block; }
+  .helpBtn { width: 34px; height: 34px; padding: 0; margin-right: 6px; border-radius: 50%; }
+  #editor .tools button:not(.undoBtn):not(.redoBtn) { display: none; }
+  #roll { -webkit-touch-callout: none; user-select: none; }
+  #selBox { position: fixed; z-index: 9; border: 2px dashed #00E5FF; background: rgba(0,194,255,.18); pointer-events: none; }
+  #selMenu { position: fixed; z-index: 9; display: flex; gap: 6px; padding: 6px; border-radius: 12px; background: #1E2533; border: 1px solid #00C2FF; }
+  #selMenu button { width: 46px; height: 42px; padding: 0; font-size: 20px; }
+  #selBox[hidden], #selMenu[hidden] { display: none; }
+  /* ----- 0.8.9 ----- */
+  #loader svg > g > g.device { animation: build .9s cubic-bezier(.2,.8,.3,1.1) both; }
+  @keyframes build { from { opacity: 0; transform: scale(0); } }
+  .head:has(.mute) .name { flex-basis: calc(100% - 52px); }
+  .head:has(.mute) .name span::after { content: ' ✎'; color: var(--muted); }
+  .grip { width: 46px; height: 36px; padding: 0; margin-left: auto; font-size: 22px; background: var(--line); color: var(--muted); touch-action: none; cursor: grab; }
+  .track.lifted { position: relative; z-index: 3; box-shadow: 0 0 0 2px #00E5FF; opacity: .92; }
+  .meter { position: relative; height: 14px; background: linear-gradient(90deg, #00E5FF, #4DB8FF 25%, #2F81F7 45%, #8B5CF6 62%, #EC5FB0 76%, #ff3b6b 85%, #ff1f2e); }
+  .meter i { position: absolute; top: 0; bottom: 0; right: 0; width: 100%; background: #0B0E14; }
+  .meter::after { content: ''; position: absolute; top: 0; bottom: 0; left: 85%; width: 2px; background: #E6EDF3; }
+  .clipLamp.on { animation: blink .25s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: .3; } }
+  #roll .cell.end::after { width: 6px; }
+  #editRename, #synthPreset { display: none !important; }
+  .loopBar { display: flex; align-items: center; justify-content: flex-start; gap: 6px; margin-bottom: 8px; font-size: 14px; }
+  .loopBar input { width: 52px; height: 34px; text-align: center; font: inherit; font-size: 16px; background: #1E2533; color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
+  #transport #settingsBtn { margin-left: 18px !important; }
+  #synth:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+  #synth > * { grid-column: 1 / -1; min-width: 0; margin: 0; }
+  #synth > .slider { grid-column: auto; grid-template-columns: 1fr auto; gap: 0; }
+  #synth > .slider input { grid-column: 1 / -1; order: 3; height: 28px; }
+  #editor[data-type="drum"] #synth, #editor[data-type="audio"] #synth { display: none; }
+  .inst-box { display: grid; gap: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .inst-box input, .inst-box select { width: 100%; height: 40px; margin: 0; padding: 0 10px; font: inherit; background: var(--line); color: var(--text); border: 0; border-radius: 10px; }
+  .inst-box button { height: 40px; }
+  .chips { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+  .chips[hidden] { display: none; }
+  .chips button { font-size: 12px; padding: 0 4px; }
+  .chips button[aria-pressed="true"] { background: #00C2FF; color: #0B0E14; }
+  .inst .trash { flex: 1; width: auto; height: 32px; }
+  .wideTrash { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; }
+  .wideTrash svg { width: 20px; height: 20px; }
+  #selMenu button { padding: 10px; }
+  #selMenu svg { width: 100%; height: 100%; }
+  #errorModal { position: fixed; inset: 0; z-index: 45; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(0,0,0,.7); }
+  #errorModal[hidden] { display: none; }
+  #errorModal > div { position: relative; width: min(100%, 320px); display: grid; justify-items: center; gap: 14px; padding: 36px 18px 22px; text-align: center; background: #161B26; border: 2px solid #2F81F7; border-radius: 18px; }
+  #errorModal button { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; }
+  #errorModal svg { width: 78px; height: 70px; }
+  /* ----- 0.8.9 ----- */
+  .inst .pick { height: 84px; }
+  .loopBar label { display: flex; align-items: center; gap: 3px; }
+  .meter::after { left: 70%; }
+  #piano button .dot { width: 9px; height: 9px; border-radius: 50%; background: #0B0E14; }
+  #piano button.black .dot { background: #fff; }
+  #piano button:active .dot { background: #0B0E14; }
+  #editBusy { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: rgba(11,14,20,.9); }
+  #editBusy[hidden] { display: none; }
+  #editBusy i { width: 42px; height: 42px; border: 4px solid #1E2533; border-top-color: #00C2FF; border-radius: 50%; animation: spin .7s linear infinite; }
+  /* ----- 0.8.9 ----- */
+  #errorClose { display: flex; align-items: center; justify-content: center; margin: 0; padding: 0; line-height: 1; }
+  #editBusy { background: #0B0E14; }
+</style>
+</head>
+<body>
+<div id="start"><h1>ShizaLoops</h1><button id="startNew">НОВЫЙ ПРОЕКТ</button><button id="startLoad">ЗАГРУЗИТЬ ПРОЕКТ</button><button id="startLocal" hidden>Продолжить последний</button><small id="startInfo"></small></div>
+<div id="busy" hidden><i></i></div>
+<input type="file" id="projectInput" accept=".json,application/json" hidden>
+<div id="errorModal" hidden><div role="alertdialog"><button id="errorClose" class="gray" aria-label="Закрыть">X</button>
+<svg viewBox="0 0 64 58"><path d="M32 5 L60 53 H4 Z" fill="#161B26" stroke="#ff3b4e" stroke-width="5" stroke-linejoin="round"/><path d="M32 23v13M32 44v.5" stroke="#ff3b4e" stroke-width="6" stroke-linecap="round"/></svg>
+<b id="errorText"></b></div></div>
+<div id="editBusy" hidden><i></i></div>
+<div id="loader"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <linearGradient id="cyan" x1="0" y1="1" x2="1" y2="0">
+    <stop stop-color="#2F81F7"/>
+    <stop offset="1" stop-color="#00E5FF"/>
+  </linearGradient>
+  <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#202B40"/>
+    <stop offset="1" stop-color="#111722"/>
+  </linearGradient>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+<rect rx="72" fill="#0B0E14"/>
+
+<g transform="translate(16 0)">
+<!-- 8 vertical equalizer bars -->
+<g class="eq" fill="url(#cyan)" filter="url(#glow)">
+  <rect x="91" y="160" width="25" height="66" rx="12"/>
+  <rect x="130" y="126" width="25" height="100" rx="12"/>
+  <rect x="169" y="94" width="25" height="132" rx="12"/>
+  <rect x="208" y="135" width="25" height="91" rx="12"/>
+  <rect x="247" y="76" width="25" height="150" rx="12"/>
+  <rect x="286" y="117" width="25" height="109" rx="12"/>
+  <rect x="325" y="146" width="25" height="80" rx="12"/>
+  <rect x="364" y="168" width="25" height="58" rx="12"/>
+</g>
+
+<!-- Device: edges aligned with equalizer -->
+<g class="device"><rect x="91" y="242" width="298" height="192" rx="30"
+      fill="url(#body)" stroke="#30415D" stroke-width="3"/>
+
+<rect x="105" y="257" width="270" height="162" rx="22"
+      fill="#1E2533" stroke="#29364C" stroke-width="1.5"/>
+
+<!-- DJ horizontal fader -->
+<rect x="120" y="275" width="240" height="7" rx="3.5"
+      fill="#0B111D"/>
+
+<rect class="fill" x="120" y="275" width="155" height="7" rx="3.5"
+      fill="url(#cyan)" filter="url(#glow)"/>
+
+<!-- Rectangular fader handle -->
+<rect class="slide" x="261" y="264" width="28" height="29" rx="5"
+      fill="#263A55" stroke="#00C2FF" stroke-width="2"/>
+
+<rect class="slide" x="273" y="269" width="4" height="19" rx="2"
+      fill="#00E5FF" filter="url(#glow)"/>
+
+<!-- Three horizontal indicators -->
+<g fill="url(#cyan)" filter="url(#glow)">
+  <rect x="120" y="329" width="75" height="12" rx="6"/>
+  <rect x="120" y="354" width="49" height="12" rx="6" opacity=".7"/>
+  <rect x="120" y="379" width="25" height="12" rx="6" opacity=".4"/>
+</g>
+
+<!-- Rotary knob on the right -->
+<circle cx="320" cy="358" r="47"
+        fill="#0B111D" stroke="#304866" stroke-width="4"/>
+
+<circle cx="320" cy="358" r="36"
+        fill="#19283E" stroke="#2F81F7" stroke-width="2"/>
+
+<circle cx="320" cy="358" r="25" fill="#111B2A"/>
+
+<!-- Knob indicator pointing upper-right -->
+<g class="knob"><path d="M320 358 L335 340"
+      stroke="#00E5FF" stroke-width="7"
+      stroke-linecap="round" filter="url(#glow)"/></g>
+
+<circle cx="320" cy="358" r="4" fill="#00C2FF"/></g>
+
+</g>
+
+<!-- Branding -->
+<text class="brand" stroke="#EAF7FF" stroke-width="1" x="256" y="482" text-anchor="middle"
+      fill="#EAF7FF" font-family="Arial,sans-serif"
+      font-size="39" font-weight="bold" letter-spacing="1.2">
+  ShizaLoops
+</text>
+
+</svg></div>
+<main>
+  <header class="top">
+    <img src="data:image/png;base64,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" width="40" height="40" alt="Логотип">
+    <div class="title"><h1>ShizaLoops <small class="ver">0.8.9</small></h1><p class="byline">by Fr1ry!</p></div>
+        <button id="menuBtn" class="gray" aria-label="Меню">⋮</button>
+    <div id="menu" hidden>
+      <button id="newBtn">Новый проект</button>
+      <button id="saveBtn">Сохранить</button>
+      <button id="loadBtn">Загрузить</button>
+      <button id="fileSaveBtn">Скачать проект файлом</button>
+      <button id="fileOpenBtn">Открыть файл проекта</button>
+      <button id="exportBtn">Экспорт M4A</button>
+      <button id="againBtn" disabled>Скачать файл ещё раз</button>
+    </div>
+  </header>
+
+  <div id="home">
+  <section class="panel">
+    <div class="bar" id="transport"><div><button class="gray undoBtn" aria-label="Отменить">←</button><button class="gray redoBtn" aria-label="Повторить">→</button></div><button id="playBtn" aria-label="Play или Stop">▶</button><button id="settingsBtn" class="gray" aria-expanded="false" aria-label="Настройки: BPM, длина, громкость">∨</button></div>
+    <div id="fallback" hidden>
+      <p>Этот браузер не умеет записывать M4A. Выбери другой формат:</p>
+      <div class="actions">
+        <button id="wavBtn" class="gray">WAV</button>
+        <button id="webmBtn" class="gray">WebM</button>
+      </div>
+    </div>
+
+    <p id="status">Скрипт не запустился. Открой файл в Chrome или Edge.</p>
+    <div id="settings"><div>
+    <div class="loopBar"><button id="loopBtn" class="gray" aria-pressed="false">⟲ Loop</button><label>от:<input id="loopStart" type="number" min="1"></label><label>до:<input id="loopEnd" type="number" min="1"></label></div>
+    <div class="slider" id="bpmRow">BPM
+      <input type="range" hidden id="bpm" min="20" max="300" step="any" value="120" aria-label="Темп">
+      <input type="text" id="bpmInput" inputmode="decimal" enterkeyhint="done" value="120" aria-label="Темп, BPM">
+    </div>
+    <div class="slider" id="lenRow">Длина, тактов
+      <input type="range" hidden id="length" min="16" max="512" step="16" value="64"><output id="lengthValue" hidden></output>
+      <input type="text" id="lengthInput" inputmode="numeric" enterkeyhint="done" value="16" aria-label="Длина в тактах">
+    </div>
+    <label class="slider" style="display:none">Общая
+      <input type="range" id="master" min="0" max="100" value="60">
+      <output id="masterValue">60%</output>
+    </label>
+    </div></div>
+  </section>
+
+  <section class="panel studio" id="studio">
+    <aside id="inst">
+      <div class="spacer" aria-hidden="true"></div>
+      <div id="list"></div>
+      <button id="addBtn" class="gray" aria-label="Добавить инструмент">+</button>
+    </aside>
+    <div id="seqView" class="view"><div class="lane"><div id="grid"></div><div class="playhead"></div></div></div>
+  </section>
+  </div>
+
+  <div id="editor" hidden>
+    <div class="editbar">
+      <button id="backBtn" class="gray">← Назад</button>
+      <b id="editTitle"></b>
+      <button id="editRename" class="gray" aria-label="Переименовать">✎</button>
+      <button id="editPlay" class="gray" aria-label="Play или Stop">▶</button>
+    </div>
+    <div class="tools"><button class="gray undoBtn" aria-label="Отменить">←</button><button class="gray redoBtn" aria-label="Повторить">→</button>
+      <button id="selBtn" class="gray" aria-pressed="false">Выбрать</button><button id="allBtn" class="gray">Все</button>
+      <button id="copyBtn" class="gray">Копировать</button><button id="pasteBtn" class="gray">Вставить</button>
+      <button id="dupBtn" class="gray">Дублировать</button><button id="delBtn" class="gray">Удалить</button>
+      <small id="editInfo">Место вставки: нажми на номер шага</small>
+    </div>
+    <section class="panel" id="clipBox">Начать с шага <input id="clipAt" type="number" min="1"><button id="flipBtn" class="gray" style="display:block;margin-top:8px">⇄ Реверс</button><div id="takes"></div><button id="takeMic" class="gray takeBtn">+ Дубль: микрофон</button> <button id="takeFile" class="gray takeBtn">+ Дубль: файл</button><label class="slider">Повторы<input type="range" id="reps" min="1" max="32"><output></output></label><div id="clipWave"></div><label class="slider">Начало<input type="range" id="cutA" min="0" max="99"><output></output></label><label class="slider">Конец<input type="range" id="cutB" min="1" max="100"><output></output></label></section>
+    <div class="modesBar" id="modeBar"><button id="gridTab" class="gray">Сетка</button><button id="keysTab" class="gray">Клавиши</button><button id="recBtn" class="gray" aria-pressed="false">● Запись</button></div>
+    <div class="modesBar"><select id="drumTpl" class="pick2"></select><select id="synthPreset" class="pick2"></select></div>
+    <section class="panel" id="playArea"><div id="piano"></div><div id="pads"></div></section>
+    <select id="keySel" aria-label="Тональность"></select>
+    <section class="panel" id="rollPanel">
+      <div id="rollView" class="view"><div class="lane"><div id="roll"></div><div class="playhead"></div></div></div>
+    </section>
+    <section class="panel" id="synth">
+      <b id="synthTitle"></b>
+      <select id="wave" aria-label="Форма волны">
+        <option value="sine">Синус: мягкий</option>
+        <option value="triangle">Треугольник: как флейта</option>
+        <option value="square">Квадрат: 8-бит</option>
+        <option value="sawtooth">Пила: яркий</option>
+      </select>
+    </section>
+  </div>
+
+  <div id="sheet" hidden>
+    <div class="panel">
+      <div class="sheetHead"><b>Добавить дорожку</b><button id="sheetClose" class="gray" aria-label="Закрыть">X</button></div>
+      <button id="addDrum" class="gray">🥁 Драм-машина</button>
+      <button id="addMidi" class="gray">🎹 MIDI-инструмент</button>
+      <button id="addFile" class="gray">📁 Импорт звука (MP3/WAV)</button>
+      <button id="addMic" class="gray">🎤 Запись с микрофона</button>
+      <input type="file" id="fileInput" accept="audio/*" hidden>
+      <small id="sheetInfo"></small>
+    </div>
+  </div>
+  <aside id="drawer">
+    <div id="mixerPanel" inert>
+    <div class="top"><b>Микшер</b><span><button class="gray undoBtn" aria-label="Отменить">←</button><button class="gray redoBtn" aria-label="Повторить">→</button></span></div>
+    <div id="tracks"></div>
+    </div>
+    <button id="mixerHandle" aria-label="Открыть микшер"><span>»</span></button>
+  </aside>
+
+  <div id="renameModal" hidden>
+    <div class="panel" role="dialog" aria-modal="true" aria-label="Новое название">
+      <b>Новое название</b>
+      <input type="text" id="renameInput" maxlength="24" enterkeyhint="done" autocomplete="off">
+      <div class="actions">
+        <button id="renameCancel" class="gray">Отмена</button>
+        <button id="renameOk" class="gray">ОК</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="fxModal" hidden>
+    <div id="fxBox" role="dialog" aria-modal="true" aria-labelledby="fxTitle">
+      <div class="top"><b id="fxTitle"></b><button id="fxClose" class="gray" aria-label="Закрыть">X</button></div>
+      <div id="fxBody"></div>
+    </div>
+  </div>
+
+  <!-- Сюда выводятся ошибки, чтобы их было видно и на телефоне -->
+  <div id="errorBox"></div>
+</main>
+
+<script>
+// ===== Показ ошибок на экране =====
+function showError(text) {
+  const box = document.getElementById('errorBox');
+  box.style.display = 'block';
+  box.textContent += 'Ошибка: ' + text + '\n';
+}
+window.addEventListener('error', e => showError(e.message + ' (строка ' + e.lineno + ')'));
+window.addEventListener('unhandledrejection', e => showError(String(e.reason)));
+
+// ===== Настройки =====
+let steps = 64;   // длина ленты в шагах
+const FREQS = [220, 330, 440, 550, 262, 392, 494, 196];   // тон клеток секвенсора
+const COLORS = ['#2F81F7', '#00C2FF', '#4DD0E1', '#7986CB', '#9575CD', '#A7D8FF'];
+const colorFor = n => COLORS[n - 1] || `hsl(${185 + n * 29 % 90}, 80%, 68%)`;
+
+function newTrack(number) {
+  return {
+    number, name: 'Инструмент ' + number,
+    freq: FREQS[(number - 1) % FREQS.length],
+    color: colorFor(number),
+    volume: 80, pan: 0, mute: false, solo: false,
+    type: 'midi', sample: '', at: 0, base: 120,        // base = темп, при котором добавлен звук                  // тип дорожки, аудиофайл, шаг начала
+    steps: new Set(),
+    notes: new Map(),                               // "высота:начало" -> длина в шагах
+    wave: 'triangle', a: 10, d: 120, s: 60, r: 150, // синтезатор
+    glide: 0, flip: 0, takes: [], reps: 1, sideSrc: 0, sideAmt: 70, ampType: 1, ppTime: 250, ppMix: 50, tsLen: 1, tsEvery: 2,
+    rev: 0, dtime: 300, dmix: 0,                    // реверб и эхо
+    low: 0, mid: 0, high: 0,                        // эквалайзер, дБ
+    ftype: 'lp', lp: 1000, hp: 0,                   // фильтр
+    cth: 0, crat: 1, catt: 10, crel: 250            // компрессор
+    , eqOn: true, compOn: true, revOn: true, delayOn: true, filterOn: true,
+    chain: [], tuneKey: 0, tuneMin: 0, cutA: 0, cutB: 100, semi: 7, tune: 100, ampGain: 8, ampTone: 3500, ampLevel: 60, drive: 40, dblMix: 60, dblTime: 25, ceil: -12, revTone: 8000,   // какие эффекты стоят на дорожке
+    crushOn: true, bits: 8, down: 4,                   // биткрашер
+    stereoOn: true, speed: 5, width: 50                // стерео (speed 5 = 0.5 Гц)
+  };
+}
+const tracks = [newTrack(1)];
+const bus = Object.assign(newTrack(0), { name: 'Мастер', color: '#00E5FF' });   // общий канал
+let headStep = 0, songKey = '';   // позиция бегунка и тональность
+
+const $ = id => document.getElementById(id);
+const playBtn = $('playBtn');
+const masterSlider = $('master');
+const bpmSlider = $('bpm');
+
+let audio = null;          // "звуковой движок" браузера
+let master = null;         // общая громкость
+let limiter = null;        // последний узел перед динамиками
+let stepsLeft = Infinity;  // сколько шагов ещё играть (при экспорте 32)
+let recorder = null;       // идёт запись, если не null
+let loopOn = false, loopStart = 1, loopEnd = 4;   // в тактах, 1 такт = 4 шага
+let timer = null;          // таймер секвенсора (не null = играет)
+let nextStep = 0;          // какой шаг планируем следующим
+let nextTime = 0;          // когда он должен прозвучать
+let queue = [];            // шаги, которые ждут показа бегунком
+let frame = 0;
+const voices = new Set();  // звучащие и запланированные ноты
+
+// ===== Микшер =====
+function isAudible(t) {
+  const anySolo = tracks.some(x => x.solo);
+  return !t.mute && (!anySolo || t.solo);
+}
+function trackLevel(t) {
+  if (t === bus) return 1;
+  return isAudible(t) ? (t.volume / 100) * 0.25 : 0;
+}
+function applyMix() {
+  tracks.forEach(t => {
+    t.card.classList.toggle('silent', !isAudible(t));
+    if (!audio) return;
+    t.gain.gain.setTargetAtTime(trackLevel(t), audio.currentTime, 0.02);
+    t.panner.pan.setTargetAtTime(t.pan / 100, audio.currentTime, 0.02);
+  });
+}
+function panText(v) {
+  if (v === 0) return 'Центр';
+  return v < 0 ? 'Л ' + -v : 'П ' + v;
+}
+
+// ===== Лента и инструменты =====
+const LABEL = 38, GAP = 4;
+const NAMES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const rollCells = [], beatCells = [], selected = new Set();
+let selecting = false, cursor = 0, clipboard = [], nums = [];
+let current = tracks[0];
+
+function add(parent, tag, className, text = '') {
+  const el = document.createElement(tag);
+  el.className = className;
+  el.textContent = text;
+  parent.appendChild(el);
+  return el;
+}
+function header(grid) {
+  return Array.from({ length: steps }, (_, i) => add(grid, 'div', 'num', i % 4 === 0 ? String(i / 4 + 1) : ''));
+}
+function makeCell(grid, i, label, onClick) {
+  const cell = add(grid, 'button', 'cell' + (i % 4 === 0 ? ' beat' : ''));
+  cell.setAttribute('aria-label', label + ', шаг ' + (i + 1));
+  cell.addEventListener('click', onClick);
+  return cell;
+}
+function mark(cell, on) {
+  cell.classList.toggle('on', on);
+  cell.setAttribute('aria-pressed', on);
+}
+function preview(t, freq) {
+  if (timer) return;
+  initAudio();
+  audio.resume();
+  playNote(t, freq, audio.currentTime + 0.01);
+}
+const noteFreq = midi => 440 * Math.pow(2, (midi - 69) / 12);
+
+function renderInstruments() {
+  $('list').textContent = '';
+  tracks.forEach(t => {
+    const row = t.row = add($('list'), 'div', 'inst');
+    row.style.setProperty('--color', t.color);
+    const pick = add(row, 'button', 'pick');
+    add(pick, 'span', '', t.name);
+    pick.title = t.name;
+    pick.addEventListener('click', () => openEditor(t));
+  });
+}
+// ===== Переименование =====
+let renaming = null;
+function openRename(t) {
+  renaming = t;
+  $('renameInput').value = t.name;
+  $('renameModal').hidden = false;
+  $('renameInput').focus();
+  $('renameInput').select();
+}
+function closeRename() {
+  $('renameModal').hidden = true;
+  renaming = null;
+}
+function applyRename() {
+  const t = renaming, name = $('renameInput').value.trim().slice(0, 24);
+  closeRename();
+  if (!t || !name) return;   // пустое поле: оставляем старое название
+  t.name = name;
+  renderInstruments();
+  $('tracks').textContent = '';
+  renderMaster();
+  tracks.forEach(renderCard);
+  selectTrack(current);      // обновляет заголовки редактора
+  applyMix();
+  if (!$('home').hidden) {
+    const left = $('seqView').scrollLeft;
+    renderOverview();
+    $('seqView').scrollLeft = left;
+  }
+}
+$('renameOk').addEventListener('click', applyRename);
+$('renameCancel').addEventListener('click', closeRename);
+$('renameInput').addEventListener('keydown', e => { if (e.key === 'Enter') applyRename(); });
+$('editRename').addEventListener('click', () => openRename(current));
+
+function destroyTrack(t) {   // отключаем звуковые узлы дорожки
+  if (!t.fx) return;
+  t.fx.feedback.disconnect();
+  t.fx.lfo.stop();
+  Object.values(t.fx.ins).forEach(x => x.out.disconnect());
+  t.fx.crush.onaudioprocess = null;
+  t.fx.crush.disconnect();
+  t.gain.disconnect();
+  t.panner.disconnect();
+}
+function removeTrack(t, button) {
+  if (tracks.length === 1) return say('Нужен хотя бы один инструмент');
+  if (!button.classList.contains('sure')) {   // первое нажатие только переспрашивает
+    button.classList.add('sure');
+    const label = button.textContent;
+    button.textContent = label === '×' ? '?' : 'Нажми ещё раз, чтобы удалить';
+    say('Нажми «?», чтобы удалить: ' + t.name);
+    setTimeout(() => { button.classList.remove('sure'); button.textContent = label; }, 2500);
+    return;
+  }
+  destroyTrack(t);
+  tracks.splice(tracks.indexOf(t), 1);
+  render();
+  say('Удалён: ' + t.name);
+}
+// Обзор проекта: по строке на инструмент, только для просмотра
+function renderOverview() {
+  const grid = $('grid');
+  grid.textContent = '';
+  ruler = add(grid, 'div', 'ruler');
+  updateRuler();
+  tracks.forEach(t => {
+    const lane = add(grid, 'button', 'laneRow');
+    lane.style.setProperty('--color', t.color);
+    lane.setAttribute('aria-label', 'Открыть редактор: ' + t.name);
+    const block = (step, length, className) => {
+      const b = add(lane, 'i', className);
+      b.style.setProperty('--at', step);
+      b.style.setProperty('--len', length);
+      return b;
+    };
+    t.steps.forEach(step => { if (step < steps) block(step, 1, 'hit'); });
+    t.notes.forEach((length, key) => {
+      const [midi, start] = key.split(':').map(Number);
+      // чем выше нота, тем выше полоска в строке
+      if (start < steps) block(start, Math.min(length, steps - start), 'mini').style.top = (t.type === 'drum' ? 3 + rowsOf(t).indexOf(midi) * 9.9 : 4 + (96 - midi) * 1.03) + 'px';
+    });
+    const clip = t.type === 'audio' && samples.get(t.sample);
+    if (clip) {
+      const peaks = (t.flip ? [...clip.peaks].reverse() : clip.peaks).slice(Math.floor(t.cutA * 0.8), Math.ceil(t.cutB * 0.8));
+      const length = clip.buffer.duration * (t.cutB - t.cutA) / 100 * t.base / 15, part = length / peaks.length;
+      for (let r = 0; r < t.reps; r++) peaks.forEach((peak, k) => {
+        const from = t.at + r * length + k * part;
+        if (from >= steps) return;
+        const bar = block(from, part, 'wave');
+        bar.style.height = (4 + peak * 72) + 'px';
+        bar.style.top = (40 - peak * 36) + 'px';
+      });
+    }
+    if (clip) {
+      const grip = add(lane, 'b', 'clip');
+      grip.style.setProperty('--at', t.at);
+      grip.style.setProperty('--len', clip.buffer.duration * (t.cutB - t.cutA) / 100 * t.base / 15 * t.reps);
+      grip.addEventListener('pointerdown', e => startClipDrag(e, t, grip));
+    }
+    lane.addEventListener('click', e =>
+      clipDragged ? (clipDragged = false) : openEditor(t, Math.floor((e.clientX - lane.getBoundingClientRect().left) / stepWidth)));
+  });
+}
+
+// Редактор одного инструмента и возврат к обзору
+let homeLeft = 0, homeTop = 0;
+let ruler = null;
+function openEditor(t, step = 0) {
+  homeLeft = $('seqView').scrollLeft;
+  homeTop = $('studio').scrollTop;
+  $('home').hidden = true;
+  $('editor').hidden = false;
+  selected.clear();
+  current = t;
+  renderRoll();
+  selectTrack(t);
+  $('rollView').scrollLeft = Math.max(0, step - 1) * (cellWidth + GAP);
+  $('editor').scrollTop = 0;
+}
+function closeEditor() {
+  $('editor').hidden = true;
+  $('home').hidden = false;
+  renderOverview();
+  $('seqView').scrollLeft = homeLeft;
+  $('studio').scrollTop = homeTop;
+}
+$('editor').hidden = true;
+$('backBtn').addEventListener('click', closeEditor);
+$('editPlay').addEventListener('click', () => (timer ? stop() : play()));
+
+// Всё рисуется заново после добавления, удаления, загрузки или смены длины
+function render() {
+  if (!tracks.includes(current)) current = tracks[0];
+  document.documentElement.style.setProperty('--steps', steps);
+  $('length').value = steps;
+  $('lengthValue').textContent = steps;
+  $('lengthInput').value = steps / 4;
+  renderInstruments();
+  renderOverview();
+  renderRoll();
+  $('tracks').textContent = '';
+  renderMaster();
+  tracks.forEach(renderCard);
+  selectTrack(current);
+  applyMix();
+}
+$('length').addEventListener('input', () => $('lengthValue').textContent = $('length').value);
+$('length').addEventListener('change', () => { steps = Number($('length').value); render(); });
+
+// Пиано-ролл: ноты от C4 (сверху) до C3 (снизу)
+let drag = null, dragged = false;
+
+// Какая нота накрывает эту клетку
+function noteAt(t, midi, step) {
+  for (let start = step; start >= 0; start--) {
+    const key = midi + ':' + start, length = t.notes.get(key);
+    if (length) return start + length > step ? { key, start, length } : null;
+  }
+  return null;
+}
+function drawRoll() {
+  beatCells.forEach((cell, i) => mark(cell, current.steps.has(i)));
+  rollCells.forEach(({ cell, midi, step }) => {
+    const note = noteAt(current, midi, step);
+    const last = !!note && step === note.start + note.length - 1;
+    mark(cell, !!note);
+    cell.classList.toggle('cont', !!note && step > note.start);
+    cell.classList.toggle('tie', !!note && !last);
+    cell.classList.toggle('end', last);
+    cell.classList.toggle('sel', !!note && selected.has(note.key));
+  });
+}
+// Тянем ноту: её конец идёт за пальцем
+function dragNote(e) {
+  if (!drag) return;
+  const view = $('rollView').getBoundingClientRect();
+  if (e.clientX > view.right - 24) $('rollView').scrollLeft += 8;
+  if (e.clientX < view.left + LABEL + 12) $('rollView').scrollLeft -= 8;
+  const x = e.clientX - $('roll').getBoundingClientRect().left - LABEL - GAP;
+  const step = Math.min(steps - 1, Math.max(0, Math.floor(x / (cellWidth + GAP))));
+  if (!dragged && step === drag.from) return;
+  dragged = true;
+  let length = 1;   // растём, пока не упрёмся в следующую ноту или конец сетки
+  while (drag.start + length <= step && !current.notes.has(drag.midi + ':' + (drag.start + length))) length++;
+  current.notes.set(drag.key, length);
+  drawRoll();
+}
+
+function renderRoll() {
+ $('roll').textContent = '';
+ rollCells.length = 0;
+ add($('roll'), 'div', 'label');
+ nums = header($('roll'));
+ nums.forEach((n, i) => n.addEventListener('click', () => { cursor = i; showCursor(); }));
+ showCursor();
+ beatCells.length = 0;
+ if (current.type === 'midi') add($('roll'), 'div', 'label', 'Бит');
+ for (let i = 0; current.type === 'midi' && i < steps; i++) {
+  beatCells.push(makeCell($('roll'), i, 'Бит', () => {
+    if (current.steps.has(i)) current.steps.delete(i);
+    else { current.steps.add(i); preview(current, current.freq); }
+    drawRoll();
+  }));
+ }
+ for (const midi of rowsOf(current)) {
+  const name = current.type === 'drum' ? DRUMS[midi] : NAMES[midi % 12] + (Math.floor(midi / 12) - 1);
+  const black = name.includes('#') ? ' black' : '';
+  add($('roll'), 'div', 'label' + black + (current.type === 'midi' && !inKey(midi) ? ' out' : ''), name);
+  for (let i = 0; i < steps; i++) {
+    const cell = makeCell($('roll'), i, name, () => {
+      if (dragged) { dragged = false; return; }   // это было растягивание, не нажатие
+      const note = noteAt(current, midi, i);
+      if (selecting) {
+        if (note && !selected.delete(note.key)) selected.add(note.key);
+        return drawRoll();
+      }
+      if (note) current.notes.delete(note.key);
+      else { current.notes.set(midi + ':' + i, 1); current.type === 'drum' ? previewDrum(midi) : preview(current, noteFreq(midi)); }
+      drawRoll();
+    });
+    if (black) cell.classList.add('black');
+    if (current.type === 'midi' && !inKey(midi)) cell.classList.add('out');
+    cell.addEventListener('pointerdown', e => startNoteDrag(e, cell, midi, i));
+    rollCells.push({ cell, midi, step: i });
+  }
+ }
+}
+
+// Ползунки синтезатора
+const PARAMS = [
+  ['a', 'Атака', 0, 500, ' мс'],
+  ['d', 'Спад', 10, 500, ' мс'],
+  ['s', 'Удержание', 0, 100, '%'],
+  ['r', 'Затухание', 10, 1000, ' мс']
+];
+const synthInputs = PARAMS.map(([key, title, min, max, unit]) => {
+  const label = add($('synth'), 'label', 'slider', title);
+  const input = add(label, 'input', '');
+  Object.assign(input, { type: 'range', min, max });
+  const out = add(label, 'output', '');
+  const show = () => { input.value = current[key]; out.textContent = current[key] + unit; };
+  input.addEventListener('input', () => { current[key] = Number(input.value); show(); });
+  return show;
+});
+$('wave').addEventListener('change', () => { current.wave = $('wave').value; });
+
+// Выбор дорожки для пиано-ролла и синтезатора
+function selectTrack(t) {
+  if (t !== current) selected.clear();
+  current = t;
+  $('roll').style.setProperty('--color', t.color);
+  tracks.forEach(x => x.row.classList.toggle('active', x === t));
+  $('editTitle').textContent = t.name;
+  $('editor').dataset.type = t.type;
+  drawTrim();
+  $('clipAt').value = t.at + 1;
+  $('synthTitle').textContent = 'Синтезатор: ' + t.name;
+  drawRoll();
+  $('wave').value = t.wave;
+  synthInputs.forEach(show => show());
+}
+
+// ===== Эффекты =====
+// Положение ползунка 0..1000 переводим в 100..20000 Гц (так удобнее крутить)
+const cutoff = t => Math.round(100 * Math.pow(200, t[t.ftype] / 1000));
+
+// "Комната" для реверберации: затухающий шум. Чем больше процент, тем длиннее хвост
+function makeRoom(percent) {
+  const length = Math.floor(audio.sampleRate * (0.3 + percent / 100 * 2.7));
+  const buffer = audio.createBuffer(2, length, audio.sampleRate);
+  for (let c = 0; c < 2; c++) {
+    const data = buffer.getChannelData(c);
+    for (let i = 0; i < length; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / length, 3);
+  }
+  return buffer;
+}
+
+// Путь звука: нота -> эквалайзер -> фильтр -> (чистый звук + эхо + реверб) -> громкость дорожки
+function buildFx(t) {
+  const eq = (type, freq) => {
+    const node = audio.createBiquadFilter();
+    node.type = type;
+    node.frequency.value = freq;
+    return node;
+  };
+  const fx = t.fx = {
+    low: eq('lowshelf', 250),
+    mid: eq('peaking', 1000),
+    high: eq('highshelf', 3000),
+    filter: audio.createBiquadFilter(),
+    comp: audio.createDynamicsCompressor(),
+    delaySend: audio.createGain(),
+    delay: audio.createDelay(1),
+    feedback: audio.createGain(),
+    revSend: audio.createGain(),
+    reverb: audio.createConvolver(),
+    mix: audio.createGain(),                  // здесь складываются все звуки дорожки
+    crush: audio.createScriptProcessor(512, 2, 2),
+    up: audio.createGain(),                   // стерео: из моно в два канала
+    split: audio.createChannelSplitter(2),
+    haas: audio.createDelay(0.05),            // правый канал чуть позже = шире
+    merge: audio.createChannelMerger(2),
+    pan: audio.createStereoPanner(),
+    lfo: audio.createOscillator(),            // качает звук влево-вправо
+    lfoDepth: audio.createGain()
+  };
+  t.input = audio.createGain();
+  const unit = () => ({ in: audio.createGain(), out: audio.createGain() });
+  const echo = unit(), room = unit();
+  fx.low.connect(fx.mid);
+  fx.mid.connect(fx.high);
+  
+  // путь filter -> (биткрашер) -> comp настраивает route()
+  fx.comp.knee.value = 0;
+  echo.in.connect(echo.out);
+  echo.in.connect(fx.delaySend);
+  room.in.connect(room.out);
+  room.in.connect(fx.revSend);
+  fx.delaySend.connect(fx.delay);
+  fx.delay.connect(echo.out);
+  fx.delay.connect(fx.feedback);             // повторы эха
+  fx.feedback.connect(fx.delay);
+  fx.feedback.gain.value = 0.4;
+  fx.revSend.connect(fx.reverb);
+  fx.reverb.connect(fx.revTone = audio.createBiquadFilter());
+  fx.revTone.connect(room.out);
+  fx.ins = { eq: { in: fx.low, out: fx.high }, filter: { in: fx.filter, out: fx.filter }, comp: { in: fx.comp, out: fx.comp },
+    delay: echo, rev: room, stereo: { in: fx.up, out: fx.pan } };
+  Object.values(fx.ins).forEach(u => u.set = () => {});
+
+  // стерео
+  fx.up.channelCount = 2;
+  fx.up.channelCountMode = 'explicit';
+  fx.up.connect(fx.split);
+  fx.split.connect(fx.merge, 0, 0);
+  fx.split.connect(fx.haas, 1, 0);
+  fx.haas.connect(fx.merge, 0, 1);
+  fx.merge.connect(fx.pan);
+  fx.lfo.connect(fx.lfoDepth);
+  fx.lfoDepth.connect(fx.pan.pan);
+  fx.lfo.start();
+
+  // биткрашер: грубо округляем громкость и повторяем один отсчёт несколько раз
+  let count = 0;
+  const held = [0, 0];
+  fx.crush.onaudioprocess = e => {
+    const levels = Math.pow(2, t.bits - 1);
+    const input = [0, 1].map(c => e.inputBuffer.getChannelData(c));
+    const output = [0, 1].map(c => e.outputBuffer.getChannelData(c));
+    for (let i = 0; i < output[0].length; i++) {
+      if (count <= 0) {
+        held[0] = Math.round(input[0][i] * levels) / levels;
+        held[1] = Math.round(input[1][i] * levels) / levels;
+        count = t.down;
+      }
+      count--;
+      output[0][i] = held[0];
+      output[1][i] = held[1];
+    }
+  };
+
+  fx.reverb.buffer = makeRoom(t.rev);
+  applyFx(t, true);
+}
+
+// Переносим значения ползунков в звуковые узлы
+function applyFx(t, instant) {
+  if (!t.fx) return;
+  const set = (param, value) => {
+    if (instant) param.value = value;
+    else param.setTargetAtTime(value, audio.currentTime, 0.02);
+  };
+  const fx = t.fx;
+  const on = id => t.chain.includes(id) && t[id + 'On'];
+  set(fx.low.gain, on('eq') ? t.low : 0);
+  set(fx.mid.gain, on('eq') ? t.mid : 0);
+  set(fx.high.gain, on('eq') ? t.high : 0);
+  fx.filter.type = on('filter') && t.ftype === 'hp' ? 'highpass' : 'lowpass';
+  set(fx.filter.frequency, on('filter') ? cutoff(t) : audio.sampleRate / 2);
+  set(fx.delay.delayTime, t.dtime / 1000);
+  set(fx.delaySend.gain, on('delay') ? t.dmix / 100 : 0);
+  set(fx.revSend.gain, on('rev') ? t.rev / 100 : 0);
+  set(fx.comp.threshold, on('comp') ? t.cth : 0);
+  set(fx.comp.ratio, on('comp') ? t.crat : 1);
+  set(fx.comp.attack, t.catt / 1000);
+  set(fx.comp.release, t.crel / 1000);
+  set(fx.lfo.frequency, t.speed / 10);
+  set(fx.lfoDepth.gain, t.speed ? t.width / 100 : 0);
+  set(fx.haas.delayTime, t.width / 100 * 0.02);
+  // биткрашер и стерео, когда не нужны, полностью обходятся
+  set(fx.revTone.frequency, t.revTone);
+  if (t === bus) t.panner.pan.value = t.pan / 100;
+  // включённые эффекты соединяются в порядке цепочки дорожки
+  const ids = t.chain.filter(on);
+  ids.forEach(id => { fx.ins[id] = fx.ins[id] || makeInsert(id, t); fx.ins[id].set(); });
+  if (fx.routed !== ids.join()) {
+    t.input.disconnect();
+    Object.values(fx.ins).forEach(x => x.out.disconnect());
+    let last = t.input;
+    ids.forEach(id => { last.connect(fx.ins[id].in); last = fx.ins[id].out; });
+    last.connect(t.gain);
+    fx.routed = ids.join();
+  }
+}
+
+function miniSlider(t, box, title, min, max, get, put, format) {
+  const label = add(box, 'label', 'slider', title);
+  const input = add(label, 'input', '');
+  Object.assign(input, { type: 'range', min, max });
+  const out = add(label, 'output', '');
+  const show = () => { input.value = get(); out.textContent = format(); };
+  input.addEventListener('input', () => { put(Number(input.value)); show(); applyFx(t); });
+  show();
+  return { input, show };
+}
+
+// Библиотека. Порядок в списке = порядок обработки звука
+const LIBRARY = [['eq', 'Эквалайзер', '🎚️'], ['filter', 'Фильтр', '〰️'], ['tune', 'Автотюн', '🎯'], ['pitch', 'Питчер', '↕️'],
+  ['amp', 'Амп', '🎸'], ['sat', 'Сатурация', '🔥'], ['crush', 'Биткрашер', '👾'], ['dbl', 'Дабблер', '👥'], ['limit', 'Лимитер', '🧱'],
+  ['comp', 'Компрессор', '🗜️'], ['delay', 'Дилей', '🔁'], ['rev', 'Реверберация', '🏛️'], ['ping', 'Пинг-понг дилей', '🏓'], ['tape', 'Tape Stop', '📼'], ['stereo', 'Стерео', '🎧']];
+const FX_SLIDERS = {
+  eq: [['low', 'Низкие', -12, 12, ' дБ'], ['mid', 'Средние', -12, 12, ' дБ'], ['high', 'Высокие', -12, 12, ' дБ']],
+  comp: [['cth', 'Threshold', -60, 0, ' дБ'], ['crat', 'Ratio', 1, 20, ':1'], ['catt', 'Attack', 0, 500, ' мс'], ['crel', 'Release', 20, 1000, ' мс']],
+  rev: [['rev', 'Комната/Mix', 0, 100, '%'], ['revTone', 'Тон', 1000, 12000, ' Гц']],
+  delay: [['dtime', 'Время', 50, 800, ' мс'], ['dmix', 'Mix', 0, 100, '%']],
+  crush: [['bits', 'Битность', 2, 16, ''], ['down', 'Downsample', 1, 20, '×']],
+  stereo: [['speed', 'Скорость ×0.1', 0, 50, ' '], ['width', 'Ширина', 0, 100, '%']],
+  tune: [['tune', 'Сила', 0, 100, '%']],
+  pitch: [['semi', 'Полутоны', -12, 12, '']],
+  amp: [['ampGain', 'Гейн', 1, 30, ''], ['ampTone', 'Тон', 500, 8000, ' Гц'], ['ampLevel', 'Уровень', 0, 100, '%']],
+  sat: [['drive', 'Драйв', 0, 100, '%']],
+  dbl: [['dblMix', 'Mix', 0, 100, '%'], ['dblTime', 'Задержка', 10, 50, ' мс']],
+  ping: [['ppTime', 'Время', 60, 800, ' мс'], ['ppMix', 'Mix', 0, 100, '%']],
+  tape: [['tsLen', 'Торможение', 1, 3, ' с'], ['tsEvery', 'Раз в (×16 шагов)', 1, 8, '']],
+  limit: [['ceil', 'Порог', -30, 0, ' дБ']]
+};
+
+function reopenFx(t) { applyFx(t); openFx(t); }
+
+// Без id показываем плитки-превью, с id — настройки одного эффекта
+function openFx(t, id) {
+  $('fxTitle').textContent = 'Эффекты: ' + t.name;
+  $('fxBox').style.setProperty('--color', t.color);
+  const body = $('fxBody');
+  body.textContent = '';
+  if (id) {
+    const title = LIBRARY.find(x => x[0] === id)[1], flag = id + 'On';
+    add(body, 'button', 'gray wide', '← Все эффекты').addEventListener('click', () => openFx(t));
+    const box = add(body, 'section', 'panel fxcard wide');
+    box.style.height = 'auto';
+    const head = add(box, 'div', 'fxhead');
+    add(head, 'b', '', title);
+    const power = add(head, 'button', 'power');
+    const show = () => {
+      power.textContent = t[flag] ? 'Вкл' : 'Выкл';
+      power.setAttribute('aria-pressed', !!t[flag]);
+      box.classList.toggle('off', !t[flag]);
+    };
+    power.addEventListener('click', () => { t[flag] = !t[flag]; show(); applyFx(t); });
+    trashButton(head, 'Удалить эффект', () => { t.chain = t.chain.filter(x => x !== id); reopenFx(t); commit(); });
+    show();
+    if (id === 'tune') {
+      const select = add(box, 'select', '');
+      NAMES.forEach((name, i) => add(select, 'option', '', name).value = i);
+      select.value = t.tuneKey;
+      select.addEventListener('change', () => t.tuneKey = Number(select.value));
+      const modes = add(box, 'div', 'modes');
+      const buttons = ['Maj', 'Min'].map((name, m) => {
+        const b = add(modes, 'button', '', name);
+        b.setAttribute('aria-pressed', t.tuneMin === m);
+        b.addEventListener('click', () => { t.tuneMin = m; buttons.forEach((x, i) => x.setAttribute('aria-pressed', i === m)); });
+        return b;
+      });
+    }
+    if (id === 'amp') {
+      const modes = add(box, 'div', 'modes');
+      const buttons = ['Clean', 'Crunch', 'Lead'].map((name, i) => {
+        const b = add(modes, 'button', '', name);
+        b.setAttribute('aria-pressed', t.ampType === i);
+        b.addEventListener('click', () => { t.ampType = i; buttons.forEach((x, j) => x.setAttribute('aria-pressed', i === j)); applyFx(t); });
+        return b;
+      });
+    }
+    add(head, 'button', 'gray helpBtn', '?').addEventListener('click', () => box.classList.toggle('help'));
+    head.insertBefore(head.lastChild, power);
+    add(box, 'div', 'hint', HINTS[id][0]);
+    if (id === 'comp') {
+      const select = add(box, 'select', '');
+      add(select, 'option', '', 'Сайдчейн: выключен').value = 0;
+      tracks.filter(x => x !== t).forEach(x => add(select, 'option', '', 'Сайдчейн от: ' + x.name).value = x.number);
+      select.value = t.sideSrc;
+      select.addEventListener('change', () => t.sideSrc = Number(select.value));
+      add(box, 'div', 'hint', 'Когда выбранная дорожка бьёт (у драмки — кик), эта на миг становится тише.');
+      miniSlider(t, box, 'Приглушение', 0, 100, () => t.sideAmt, v => t.sideAmt = v, () => t.sideAmt + '%');
+    }
+    if (id === 'filter') {
+      const modes = add(box, 'div', 'modes');
+      const freq = miniSlider(t, box, 'Срез', 0, 1000, () => t[t.ftype], v => t[t.ftype] = v, () => cutoff(t) + ' Гц');
+      const buttons = [['lp', 'Low-pass'], ['hp', 'High-pass']].map(([type, name]) => {
+        const b = add(modes, 'button', '', name);
+        b.setAttribute('aria-pressed', t.ftype === type);
+        b.addEventListener('click', () => {
+          t.ftype = type;
+          buttons.forEach(x => x.setAttribute('aria-pressed', x === b));
+          freq.show();
+          applyFx(t);
+        });
+        return b;
+      });
+      add(box, 'div', 'hint', HINTS[id][1].cut);
+    } else FX_SLIDERS[id].forEach(([key, name, min, max, unit]) => {
+      const slider = miniSlider(t, box, name, min, max, () => t[key], v => t[key] = v, () => t[key] + unit);
+      add(box, 'div', 'hint', HINTS[id][1][key] || '');
+      if (key === 'rev') slider.input.addEventListener('change', () => { if (t.fx) t.fx.reverb.buffer = makeRoom(t.rev); });
+    });
+  } else {
+    const presets = add(body, 'details', 'presets');
+    add(presets, 'summary', '', 'Пресеты');
+    presetBar(presets, () => t);
+    const tiles = add(body, 'div', 'tiles');
+    t.chain.forEach((key, i) => {
+      const [, name, icon] = LIBRARY.find(x => x[0] === key);
+      const cell = add(tiles, 'div', 'cellFx');
+      const tile = add(cell, 'button', 'tile');
+      add(tile, 'small', '', i + 1 + '.');
+      add(tile, 'span', 'icon', icon);
+      add(tile, 'b', '', name);
+      add(tile, 'small', '', t[key + 'On'] ? 'Вкл' : 'Выкл');
+      tile.addEventListener('click', () => openFx(t, key));
+      const arrows = add(cell, 'div', 'arrows');
+      [['▲', -1, 'Раньше: '], ['▼', 1, 'Позже: ']].forEach(([label, step, hint]) => {
+        const b = add(arrows, 'button', 'gray', label);
+        b.setAttribute('aria-label', hint + name);
+        b.disabled = !t.chain[i + step];
+        b.addEventListener('click', () => {
+          const chain = [...t.chain];
+          [chain[i], chain[i + step]] = [chain[i + step], chain[i]];
+          t.chain = chain;
+          reopenFx(t);
+        });
+      });
+    });
+    const library = add(body, 'details', 'library wide');
+    library.style.height = 'auto';
+    add(library, 'summary', '', '+ Добавить эффект');
+    const list = add(library, 'div', '');
+    LIBRARY.filter(([key]) => !t.chain.includes(key)).forEach(([key, name, icon]) => {
+      add(list, 'button', 'gray', icon + ' ' + name).addEventListener('click', () => {
+        t.chain = [...t.chain, key];
+        t[key + 'On'] = true;
+        reopenFx(t);
+      });
+    });
+  }
+  $('fxModal').hidden = false;
+  refreshPresetLists();
+}
+
+// ===== Вставные эффекты =====
+const curve = shape => Float32Array.from({ length: 1024 }, (_, i) => shape(i / 511.5 - 1));
+
+// Сдвиг высоты: две "читающие головки" с плавной склейкой
+function shifter(getRatio) {
+  const node = audio.createScriptProcessor(2048, 1, 1);
+  const SIZE = 8192, WINDOW = 2048, ring = new Float32Array(SIZE);
+  let write = 0, phase = 0;
+  node.onaudioprocess = e => {
+    const input = e.inputBuffer.getChannelData(0), output = e.outputBuffer.getChannelData(0);
+    const ratio = getRatio(input);
+    for (let i = 0; i < output.length; i++) {
+      ring[write] = input[i];
+      phase = (phase + (1 - ratio) / WINDOW + 1) % 1;
+      let sum = 0;
+      for (const p of [phase, (phase + 0.5) % 1]) {
+        const at = (write - p * WINDOW - 1 + SIZE) % SIZE, j = Math.floor(at), part = at - j;
+        sum += (ring[j] * (1 - part) + ring[(j + 1) % SIZE] * part) * Math.sin(Math.PI * p) ** 2;
+      }
+      output[i] = sum;
+      write = (write + 1) % SIZE;
+    }
+  };
+  return node;
+}
+// Автотюн: ищем высоту голоса и тянем к ближайшей ноте тональности
+function inScale(midi, root, minor) {
+  return (minor ? [0, 2, 3, 5, 7, 8, 10] : [0, 2, 4, 5, 7, 9, 11]).includes((midi - root + 120) % 12);
+}
+function tuneRatio(input, t) {
+  const rate = audio.sampleRate;
+  let best = 0, lag = 0;
+  for (let d = Math.floor(rate / 900); d < rate / 80; d++) {
+    let sum = 0, a = 0, b = 0;
+    for (let i = 0; i < 1024; i += 2) {
+      sum += input[i] * input[i + d]; a += input[i] ** 2; b += input[i + d] ** 2;
+    }
+    const score = sum / (Math.sqrt(a * b) || 1);
+    if (score > best + 0.01) { best = score; lag = d; }
+  }
+  if (best < 0.8) return 1;   // тишина или шум: не трогаем
+  const midi = 69 + 12 * Math.log2(rate / lag / 440);
+  let target = Math.round(midi);
+  for (let step = 0; step < 12; step++) {
+    const up = Math.round(midi) + step, down = Math.round(midi) - step;
+    if (inScale(down, t.tuneKey, t.tuneMin)) { target = down; break; }
+    if (inScale(up, t.tuneKey, t.tuneMin)) { target = up; break; }
+  }
+  return Math.pow(2, (target - midi) * t.tune / 1200);
+}
+function makeInsert(id, t) {
+  const gain = value => { const g = audio.createGain(); if (value !== undefined) g.gain.value = value; return g; };
+  const one = (node, set = () => {}) => ({ in: node, out: node, set });
+  if (id === 'crush') return one(t.fx.crush);
+  if (id === 'pitch') return one(shifter(() => Math.pow(2, t.semi / 12)));
+  if (id === 'tune') return one(shifter(input => tuneRatio(input, t)));
+  if (id === 'sat') {
+    const shaper = audio.createWaveShaper();
+    return one(shaper, () => { const k = 1 + t.drive / 15; shaper.curve = curve(x => Math.tanh(k * x) / Math.tanh(k)); });
+  }
+  if (id === 'limit') {
+    const node = audio.createDynamicsCompressor();
+    node.ratio.value = 20; node.knee.value = 0; node.attack.value = 0.001;
+    return one(node, () => node.threshold.value = t.ceil);
+  }
+  if (id === 'amp') {
+    const pre = gain(), shaper = audio.createWaveShaper(), tone = audio.createBiquadFilter(), level = gain();
+    pre.connect(shaper); shaper.connect(tone); tone.connect(level);
+    return { in: pre, out: level, set() { pre.gain.value = t.ampGain * [0.25, 1, 3][t.ampType];
+      shaper.curve = curve(x => [Math.tanh(x), Math.max(-0.8, Math.min(0.8, 1.5 * x - 0.5 * x * x * x)), Math.tanh(6 * x) * 0.8][t.ampType]);
+      tone.frequency.value = t.ampTone; level.gain.value = t.ampLevel / 100; } };
+  }
+  if (id === 'ping') {
+    const input = gain(), output = gain(), wet = gain(), back = gain(0.45);
+    const left = audio.createDelay(1), right = audio.createDelay(1);
+    const panL = audio.createStereoPanner(), panR = audio.createStereoPanner();
+    panL.pan.value = -1; panR.pan.value = 1;
+    input.connect(output); input.connect(left);
+    left.connect(panL); panL.connect(wet); left.connect(right);
+    right.connect(panR); panR.connect(wet); right.connect(back); back.connect(left);
+    wet.connect(output);
+    return { in: input, out: output, set() { left.delayTime.value = right.delayTime.value = t.ppTime / 1000; wet.gain.value = t.ppMix / 100; } };
+  }
+  if (id === 'tape') {   // раз в несколько тактов "лента" тормозит
+    const node = audio.createScriptProcessor(1024, 1, 1), size = 1 << 19, ring = new Float32Array(size);
+    let write = 0, read = 0, clock = 0;
+    node.onaudioprocess = e => {
+      const input = e.inputBuffer.getChannelData(0), output = e.outputBuffer.getChannelData(0);
+      const rate = audio.sampleRate, length = t.tsLen * rate;
+      const period = Math.max(length + rate / 2, t.tsEvery * 16 * stepSeconds() * rate);
+      for (let i = 0; i < output.length; i++) {
+        ring[write] = input[i];
+        const slow = clock - (period - length);
+        let speed = 1, level = 1;
+        if (slow > 0) speed = level = Math.max(0, 1 - slow / length);
+        else read = write;
+        output[i] = ring[Math.floor(read)] * Math.min(1, level * 3);
+        read = (read + speed) % size;
+        write = (write + 1) % size;
+        clock = (clock + 1) % Math.floor(period);
+      }
+    };
+    return { in: node, out: node, set() {} };
+  }
+  // дабблер: две копии с крошечной задержкой слева и справа
+  const input = gain(), output = gain(), wet = gain();
+  input.connect(output);
+  const delays = [-0.9, 0.9].map(side => {
+    const delay = audio.createDelay(0.1), pan = audio.createStereoPanner();
+    pan.pan.value = side;
+    input.connect(delay); delay.connect(pan); pan.connect(wet);
+    return delay;
+  });
+  wet.connect(output);
+  return { in: input, out: output, set() {
+    delays[0].delayTime.value = t.dblTime / 1000;
+    delays[1].delayTime.value = t.dblTime / 600;
+    wet.gain.value = t.dblMix / 100;
+  } };
+}
+const closeFx = () => $('fxModal').hidden = true;
+
+// ===== Карточки дорожек =====
+function renderMaster() {
+  const card = add($('tracks'), 'section', 'panel track');
+  card.style.setProperty('--color', bus.color);
+  const head = add(card, 'div', 'head');
+  add(head, 'div', 'name', 'Мастер (весь микс)');
+  add(head, 'span', 'clipLamp', 'CLIP');
+  add(head, 'button', 'gray fxBtn', 'FX').addEventListener('click', () => openFx(bus));
+  miniSlider(bus, card, 'Громкость', 0, 100, () => Number(masterSlider.value), v => {
+    masterSlider.value = v;
+    $('masterValue').textContent = v + '%';
+    if (master) master.gain.value = v / 100;
+  }, () => masterSlider.value + '%');
+  miniSlider(bus, card, 'Панорама', -100, 100, () => bus.pan, v => bus.pan = v, () => panText(bus.pan));
+  add(add(card, 'div', 'meter'), 'i', '');
+}
+function renderCard(t) {
+  const card = document.createElement('section');
+  card.className = 'panel track';
+  card.style.setProperty('--color', t.color);
+  card.innerHTML = `
+    <div class="head">
+      <div class="name"><span></span><small>${t.freq} Гц</small></div>
+      <button class="mute" aria-pressed="${t.mute}">Mute</button>
+      <button class="solo" aria-pressed="${t.solo}">Solo</button>
+    </div>
+    <label class="slider">Громкость
+      <input type="range" class="vol" min="0" max="100" value="${t.volume}">
+      <output class="volValue">${t.volume}%</output>
+    </label>
+    <label class="slider">Панорама
+      <input type="range" class="pan" min="-100" max="100" value="${t.pan}">
+      <output class="panValue">${panText(t.pan)}</output>
+    </label>
+    `;
+  t.card = card;
+  const find = selector => card.querySelector(selector);
+  const copy = add(find('.head'), 'button', 'gray dupIcon');
+  copy.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="15" cy="9" r="7" fill="#1f5aa8"/><circle cx="9" cy="15" r="7" fill="#00C2FF" stroke="#1E2533" stroke-width="1.5"/></svg>';
+  copy.setAttribute('aria-label', 'Дублировать дорожку');
+  copy.addEventListener('click', () => duplicateTrack(t));
+  find('.head').insertBefore(copy, find('.fxBtn'));
+  if (t.type !== 'midi') find('.name small').textContent = t.type === 'drum' ? 'Драм-машина' : 'Аудио';
+  const trash = add(find('.head'), 'button', 'trash');
+  trash.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>';
+  trash.setAttribute('aria-label', 'Удалить дорожку');
+  trash.disabled = tracks.length === 1;
+  trash.addEventListener('click', () => {
+    if (!trash.classList.contains('sure')) {   // первое нажатие только переспрашивает
+      trash.classList.add('sure');
+      return setTimeout(() => trash.classList.remove('sure'), 2500);
+    }
+    destroyTrack(t);
+    tracks.splice(tracks.indexOf(t), 1);
+    render();
+  });
+  find('.name span').textContent = t.name;
+  find('.name').addEventListener('click', () => openRename(t));
+  const grip = add(find('.head'), 'button', 'grip', '≡');
+  grip.setAttribute('aria-label', 'Переместить дорожку');
+  find('.head').insertBefore(grip, find('.mute'));
+  grip.addEventListener('pointerdown', e => liftCard(e, t, card, grip));   // имя вставляем как обычный текст
+  add(find('.head'), 'button', 'gray fxBtn', 'FX').addEventListener('click', () => openFx(t));
+
+  ['mute', 'solo'].forEach(kind => {
+    find('.' + kind).addEventListener('click', e => {
+      t[kind] = !t[kind];
+      e.currentTarget.setAttribute('aria-pressed', t[kind]);
+      applyMix();
+    });
+  });
+  find('.vol').addEventListener('input', e => {
+    t.volume = Number(e.target.value);
+    find('.volValue').textContent = t.volume + '%';
+    applyMix();
+  });
+  find('.pan').addEventListener('input', e => {
+    let v = Number(e.target.value);
+    if (Math.abs(v) < 6) v = 0;
+    t.pan = v;
+    find('.panValue').textContent = panText(v);
+    applyMix();
+  });
+
+  $('tracks').appendChild(card);
+}
+
+// ===== Звук =====
+// Путь звука: нота -> громкость дорожки -> панорама -> общая громкость -> динамики
+function initAudio() {
+  if (audio) return;
+  const AudioEngine = window.AudioContext || window.webkitAudioContext;
+  audio = new AudioEngine();
+  master = audio.createGain();
+  master.gain.value = masterSlider.value / 100;
+  limiter = audio.createDynamicsCompressor();
+  limiter.threshold.value = -3;
+  limiter.knee.value = 0;
+  limiter.ratio.value = 20;
+  limiter.attack.value = 0.003;
+  master.connect(limiter);
+  limiter.connect(audio.destination);
+
+  setupTrack(bus);
+  tracks.forEach(setupTrack);
+}
+function setupTrack(t) {
+  t.gain = audio.createGain();
+  t.panner = audio.createStereoPanner();
+  t.gain.gain.value = trackLevel(t);
+  t.panner.pan.value = t.pan / 100;
+  t.duck = audio.createGain();
+  t.gain.connect(t.duck);
+  t.duck.connect(t.panner);
+  t.panner.connect(t === bus ? master : bus.input);
+  buildFx(t);
+}
+
+// Синтезатор: осциллятор + ADSR-огибающая (как меняется громкость ноты)
+function playNote(t, freq, time, length = 1) {
+  const osc = audio.createOscillator();
+  const env = audio.createGain();
+  osc.type = t.wave;
+  osc.frequency.value = freq;
+  if (t.glide) { osc.frequency.setValueAtTime(freq * 3, time); osc.frequency.exponentialRampToValueAtTime(freq, time + 0.07); }
+
+  const peak = (t.wave === 'square' || t.wave === 'sawtooth') ? 0.5 : 1;  // эти волны громче
+  const a = Math.max(t.a / 1000, 0.005), d = t.d / 1000, r = t.r / 1000;
+  const s = peak * t.s / 100;
+  const gate = 60 / Number(bpmSlider.value) / 4 * length;   // сколько нота "нажата"
+  const g = env.gain;
+  g.value = 0;
+  g.setValueAtTime(0, time);
+  if (gate <= a) {
+    g.linearRampToValueAtTime(peak * gate / a, time + gate);
+  } else {
+    g.linearRampToValueAtTime(peak, time + a);
+    if (gate < a + d) {
+      g.linearRampToValueAtTime(peak - (peak - s) * (gate - a) / d, time + gate);
+    } else {
+      g.linearRampToValueAtTime(s, time + a + d);
+      g.setValueAtTime(s, time + gate);
+    }
+  }
+  g.linearRampToValueAtTime(0, time + gate + r);
+
+  osc.connect(env);
+  env.connect(t.input);
+  osc.start(time);
+  osc.stop(time + gate + r + 0.02);
+
+  const voice = { osc, env };
+  voices.add(voice);
+  osc.onended = () => { voices.delete(voice); env.disconnect(); };
+}
+
+// ===== Секвенсор =====
+// Ноты назначаются чуть заранее, чтобы ритм не "плавал"
+function scheduler() {
+  if (stepsLeft > 0 && nextTime < audio.currentTime) nextTime = audio.currentTime + 0.05;
+  while (stepsLeft > 0 && nextTime < audio.currentTime + 0.1) {
+    if (fresh) voices.forEach(v => { if (v.clip) v.osc.stop(nextTime); });
+    tracks.forEach(t => {
+      if (t.type === 'audio') playClip(t, nextStep, nextTime);
+      duck(t, nextStep, nextTime);
+      if (t.steps.has(nextStep)) playNote(t, t.freq, nextTime);
+      t.notes.forEach((length, key) => {
+        const [midi, step] = key.split(':').map(Number);
+        if (step !== nextStep) return;
+        if (t.type === 'drum') playDrum(t, midi, nextTime);
+        else playNote(t, noteFreq(midi), nextTime, length);
+      });
+    });
+    queue.push({ step: nextStep, time: nextTime, dur: 60 / Number(bpmSlider.value) / 4 });
+    nextTime += 60 / Number(bpmSlider.value) / 4;   // один шаг = четверть удара
+    fresh = false;
+    const previous = nextStep;
+    nextStep = (nextStep + 1) % steps;
+    if (loopOn && !recorder) {
+      const [from, to] = loopRange();
+      if (nextStep < from || nextStep >= to) nextStep = from;
+    }
+    if (nextStep !== previous + 1) fresh = true;   // прыжок в начало
+    stepsLeft--;
+  }
+  // всё сыграно и хвосты эффектов отзвучали
+  if (stepsLeft === 0 && audio.currentTime > nextTime + TAIL) (recorder ? finishExport : stop)();
+}
+
+// ===== Бегунок =====
+let beat = null;   // последний начавшийся шаг
+const activeView = () => $('editor').hidden ? $('seqView') : $('rollView');
+const offsetOf = view => view.id === 'rollView' ? LABEL + GAP : 0;
+
+function movePlayhead(position) {
+  headStep = position;
+  const view = activeView(), off = offsetOf(view);
+  const x = off + position * pitchOf(view);
+  const head = view.querySelector('.playhead');
+  head.style.display = 'block';
+  head.style.transform = `translateX(${x}px)`;
+  // лента едет следом, когда бегунок уходит за край
+  if (x < view.scrollLeft + off || x > view.scrollLeft + view.clientWidth - 24) view.scrollLeft = x - off;
+}
+function hidePlayhead() {   // после Stop бегунок остаётся на месте
+  beat = null;
+  showHead();
+}
+function showHead() {
+  ['seqView', 'rollView'].forEach(id => {
+    const view = $(id), head = view.querySelector('.playhead');
+    head.style.transform = `translateX(${offsetOf(view) + headStep * pitchOf(view)}px)`;
+  });
+}
+// бегунок тянут за линейку; у края лента прокручивается сама
+let scrubbing = false;
+['seqView', 'rollView'].forEach(id => {
+  const view = $(id);
+  let pointerX = 0, startX = 0, moved = false, frameId = 0;
+  const follow = () => {
+    const box = view.getBoundingClientRect(), off = offsetOf(view);
+    const left = box.left + off + 40, right = box.right - 40;
+    moved = moved || Math.abs(pointerX - startX) > 8;
+    const over = !moved ? 0 : pointerX > right ? pointerX - right : pointerX < left ? pointerX - left : 0;
+    if (over) view.scrollLeft += Math.sign(over) * Math.min(14, Math.ceil(Math.abs(over) / 3));
+    headStep = Math.min(steps - 1, Math.max(0, Math.round((pointerX - box.left + view.scrollLeft - off) / pitchOf(view))));
+    showHead();
+    frameId = requestAnimationFrame(follow);
+  };
+  const release = () => {
+    if (!frameId) return;
+    cancelAnimationFrame(frameId);
+    frameId = 0;
+    scrubbing = false;
+    if (timer) seek();
+  };
+  view.addEventListener('pointerdown', e => {
+    if (recorder || !e.target.closest('.ruler, .num')) return;
+    e.preventDefault();
+    release();
+    scrubbing = true;
+    moved = false;
+    pointerX = startX = e.clientX;
+    view.setPointerCapture(e.pointerId);
+    follow();
+  });
+  view.addEventListener('pointermove', e => { pointerX = e.clientX; });
+  view.addEventListener('pointerup', release);
+  view.addEventListener('pointercancel', release);
+});
+// продолжить игру с нового места
+function seek() {
+  const now = audio.currentTime;
+  voices.forEach(({ osc, env }) => {
+    env.gain.cancelScheduledValues(now);
+    env.gain.setValueAtTime(env.gain.value, now);
+    env.gain.linearRampToValueAtTime(0, now + 0.03);
+    osc.stop(now + 0.04);
+  });
+  queue = [];
+  beat = null;
+  nextStep = Math.floor(headStep);
+  fresh = true;
+  nextTime = now + 0.06;
+  if (!loopOn) stepsLeft = steps - nextStep;
+}
+function draw() {
+  while (queue.length && queue[0].time <= audio.currentTime) beat = queue.shift();
+  if (beat && !scrubbing) movePlayhead(beat.step + Math.min(1, (audio.currentTime - beat.time) / beat.dur));
+  frame = requestAnimationFrame(draw);
+}
+
+function play(limit) {
+  const looping = limit === undefined && loopOn;
+  stepsLeft = limit || (loopOn ? Infinity : steps);
+  initAudio();
+  audio.resume();
+  if (headStep >= steps) headStep = 0;
+  nextStep = looping ? loopRange()[0] : limit ? 0 : Math.floor(headStep);
+  if (!limit && !loopOn) stepsLeft = steps - nextStep;
+  fresh = true;
+  nextTime = audio.currentTime + 0.1;
+  scheduler();
+  timer = setInterval(scheduler, 25);
+  draw();
+  playBtn.textContent = '■';
+  document.body.classList.add('playing');
+  playBtn.classList.add('playing');
+  $('editPlay').textContent = '■';
+  $('editPlay').classList.add('playing');
+  $('status').textContent = 'Играет';
+}
+
+function stop() {
+  if (recorder) {            // Stop во время записи отменяет экспорт
+    recorder.cancelled = true;
+    recorder.stop();
+    recorder = null;
+  }
+  clearInterval(timer);
+  timer = null;
+  cancelAnimationFrame(frame);
+  queue = [];
+  const now = audio.currentTime;
+  voices.forEach(({ osc, env }) => {
+    env.gain.cancelScheduledValues(now);
+    env.gain.setValueAtTime(env.gain.value, now);
+    env.gain.linearRampToValueAtTime(0, now + 0.03);
+    osc.stop(now + 0.04);
+  });
+  hidePlayhead();
+  playBtn.textContent = '▶';
+  document.body.classList.remove('playing');
+  playBtn.classList.remove('playing');
+  $('editPlay').textContent = '▶';
+  $('editPlay').classList.remove('playing');
+  $('status').textContent = 'Остановлено';
+}
+
+playBtn.addEventListener('click', () => (timer ? stop() : play()));
+
+// ===== Темп: слайдер и окошко показывают одно и то же =====
+function setBpm(value) {
+  const v = Math.round(Math.min(300, Math.max(20, value)) * 100) / 100;
+  bpmSlider.value = v;
+  $('bpmInput').value = v;
+  voices.forEach(x => { if (x.clip) x.osc.playbackRate.value = v / x.base; });
+}
+// слайдер даёт целые числа, дробные вписываются в окошко
+bpmSlider.addEventListener('input', () => setBpm(Math.round(Number(bpmSlider.value))));
+// срабатывает по Enter или когда окошко теряет фокус
+$('bpmInput').addEventListener('change', () => {
+  const text = $('bpmInput').value.trim().replace(',', '.');
+  const number = Number(text);
+  // пусто или буквы: возвращаем прежний темп
+  setBpm(text === '' || Number.isNaN(number) ? Number(bpmSlider.value) : number);
+});
+$('bpmInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('bpmInput').blur(); });
+masterSlider.addEventListener('input', () => {
+  $('masterValue').textContent = masterSlider.value + '%';
+  if (master) master.gain.setTargetAtTime(masterSlider.value / 100, audio.currentTime, 0.02);
+});
+
+// ===== Выдвижной микшер: панель и ручка двигаются вместе =====
+const drawer = $('drawer'), handle = $('mixerHandle'), HANDLE = 26;
+let gesture = null;
+
+function setMixer(open) {
+  drawer.classList.remove('dragging');
+  drawer.style.transform = handle.style.left = handle.style.top = handle.style.height = '';          // дальше панель доезжает плавно по CSS
+  drawer.classList.toggle('open', open);
+  $('mixerPanel').inert = !open;        // скрытая панель не нажимается
+  handle.firstElementChild.textContent = open ? '«' : '»';
+  handle.setAttribute('aria-label', open ? 'Закрыть микшер' : 'Открыть микшер');
+}
+drawer.addEventListener('pointerdown', e => {
+  if (!e.isPrimary || e.target.closest('input, select, textarea')) return;   // ползунки не трогаем
+  const onHandle = handle.contains(e.target), open = drawer.classList.contains('open');
+  if (!onHandle && !open) return;
+  gesture = { x: e.clientX, y: e.clientY, onHandle, open, moved: false };
+  if (onHandle) { e.preventDefault(); drawer.setPointerCapture(e.pointerId); }
+});
+drawer.addEventListener('pointermove', e => {
+  if (!gesture) return;
+  const dx = e.clientX - gesture.x, dy = e.clientY - gesture.y;
+  if (!gesture.moved) {
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 8) return;
+    if (Math.abs(dy) > Math.abs(dx)) { gesture = null; return; }   // это прокрутка списка
+    gesture.moved = true;
+    drawer.setPointerCapture(e.pointerId);
+    drawer.classList.add('dragging');
+  }
+  e.preventDefault();
+  const closed = -drawer.offsetWidth;   // сдвиг в закрытом положении
+  const x = Math.min(0, Math.max(closed, (gesture.open ? 0 : closed) + dx));
+  drawer.style.transform = `translateX(${x}px)`;
+  const part = 1 - x / closed;          // 0 закрыто, 1 открыто
+  handle.style.left = `calc(100% - ${26 * part}px)`;
+  const studio = $('studio').getBoundingClientRect();
+  handle.style.top = studio.top * (1 - part) + 'px';
+  handle.style.height = studio.height + (window.innerHeight - studio.height) * part + 'px';
+});
+drawer.addEventListener('pointerup', e => {
+  if (!gesture) return;
+  const { open, moved, onHandle, x } = gesture, dx = e.clientX - x;
+  gesture = null;
+  if (!moved) { if (onHandle) setMixer(!open); return; }   // тап по ручке
+  setMixer(open ? dx > -50 : dx > 50);                      // порог 50 px
+});
+drawer.addEventListener('pointercancel', () => {
+  if (gesture) setMixer(gesture.open);
+  gesture = null;
+});
+// с клавиатуры
+handle.addEventListener('click', e => { if (e.detail === 0) setMixer(!drawer.classList.contains('open')); });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (!$('renameModal').hidden) return closeRename();
+  if ($('fxModal').hidden) setMixer(false); else closeFx();
+});
+$('fxClose').addEventListener('click', closeFx);
+$('fxModal').addEventListener('click', e => { if (e.target === $('fxModal')) closeFx(); });
+
+// ручка микшера повторяет верх и высоту таймлайна
+function fitHandle() {
+  const box = $('studio').getBoundingClientRect();
+  if (!box.height) return;   // в редакторе оставляем прежнее место
+  drawer.style.setProperty('--ht', box.top + 'px');
+  drawer.style.setProperty('--hh', box.height + 'px');
+}
+new ResizeObserver(fitHandle).observe($('studio'));
+window.addEventListener('resize', fitHandle);
+
+$('lengthInput').addEventListener('change', () => {
+  const bars = Math.round(Number($('lengthInput').value));
+  if (bars >= 1) steps = Math.min(128, bars) * 4;   // иначе остаётся прежняя длина
+  if (headStep >= steps) headStep = 0;
+  syncLoop();
+  render();
+  showHead();
+});
+$('lengthInput').addEventListener('keydown', e => { if (e.key === 'Enter') e.target.blur(); });
+
+// ===== Зум =====
+let cellWidth = 34;   // ширина клетки в пиано-ролле
+let stepWidth = 38;   // ширина одного шага на обзоре
+const pitchOf = view => view.id === 'rollView' ? cellWidth + GAP : stepWidth;
+
+// Числа на линейке редеют, чтобы не налезать друг на друга
+function updateRuler() {
+  if (!ruler) return;
+  const barsEvery = [1, 2, 4, 8, 16].find(n => n * 4 * stepWidth >= 28) || 32;
+  ruler.classList.toggle('sparse', stepWidth < 7);
+  ruler.textContent = '';
+  for (let i = 0; i < steps; i += barsEvery * 4) add(ruler, 'span', '', Math.floor(i / 4) + 1).style.setProperty('--at', i);
+  add(ruler, 'i', 'band');
+}
+
+function setZoom(pitch, midX, view) {
+  const old = pitchOf(view), off = offsetOf(view);
+  const pos = view.scrollLeft + midX - off;   // точка между пальцами остаётся на месте
+  if (view.id === 'rollView') {
+    cellWidth = Math.min(90, Math.max(14, pitch - GAP));
+    view.style.setProperty('--cw', cellWidth + 'px');
+  } else {
+    stepWidth = Math.min(94, Math.max(3, pitch));
+    view.style.setProperty('--p', stepWidth + 'px');
+    updateRuler();
+  }
+  view.scrollLeft = pos * pitchOf(view) / old - (midX - off);
+  showHead();
+}
+[$('seqView'), $('rollView')].forEach(view => {
+  let startDist = 0, startPitch = 0;
+  const dist = e => Math.hypot(e.touches[0].clientX - e.touches[1].clientX,
+                               e.touches[0].clientY - e.touches[1].clientY);
+  const left = () => view.getBoundingClientRect().left;
+
+  view.addEventListener('touchstart', e => {
+    if (e.touches.length === 2) { startDist = dist(e); startPitch = pitchOf(view); drag = null; }
+  }, { passive: true });
+  view.addEventListener('touchmove', e => {
+    if (e.touches.length !== 2 || !startDist) return;
+    e.preventDefault();
+    const mid = (e.touches[0].clientX + e.touches[1].clientX) / 2 - left();
+    setZoom(startPitch * dist(e) / startDist, mid, view);
+  }, { passive: false });
+  view.addEventListener('touchend', () => { startDist = 0; });
+
+  // на ПК: Ctrl + колёсико мыши
+  view.addEventListener('wheel', e => {
+    if (!e.ctrlKey) return;
+    e.preventDefault();
+    setZoom(pitchOf(view) * Math.exp(-e.deltaY * 0.003), e.clientX - left(), view);
+  }, { passive: false });
+});
+
+// ===== Экспорт =====
+const TAIL = 2;   // секунды на "хвосты" эха и реверба в конце файла
+const say = text => $('status').textContent = text;
+const firstSupported = list =>
+  window.MediaRecorder ? list.find(type => MediaRecorder.isTypeSupported(type)) : undefined;
+const m4aType = firstSupported(['audio/mp4;codecs=mp4a.40.2']);   // именно AAC
+const webmType = firstSupported(['audio/webm;codecs=opus', 'audio/webm']);
+
+// внутри артефакта Claude скачивание идёт через его собственную функцию
+const inArtifact = !!(window.claude && window.claude.use);
+let artifactDownloads = null;
+let lastFile = null;
+if (inArtifact) {
+  window.claude.use('downloads').then(d => artifactDownloads = d);
+  $('wavBtn').hidden = true;   // артефакт не разрешает скачивать WAV
+}
+
+async function startExport(format) {
+  const type = format === 'm4a' ? m4aType : webmType;
+  if (!type) return say('Этот браузер не умеет записывать звук');
+  if (timer) stop();
+  $('fallback').hidden = true;
+  $('exportBtn').disabled = true;
+  initAudio();
+  await audio.resume();
+
+  const output = audio.createMediaStreamDestination();
+  limiter.connect(output);           // то же, что идёт в динамики
+  const rec = new MediaRecorder(output.stream, { mimeType: type, audioBitsPerSecond: 192000 });
+  const chunks = [];
+  rec.ondataavailable = e => chunks.push(e.data);
+  rec.onstop = async () => {
+    limiter.disconnect(output);
+    $('exportBtn').disabled = false;
+    if (rec.cancelled) return say('Экспорт отменён');
+    try {
+      let blob = new Blob(chunks, { type });
+      if (format === 'wav') blob = toWav(await audio.decodeAudioData(await blob.arrayBuffer()));
+      lastFile = { name: 'ShizaLoops.' + format, blob };
+      $('againBtn').disabled = false;
+      await saveFile();
+    } catch (e) {
+      showError(e.message);
+    }
+  };
+  rec.start();
+  recorder = rec;
+  play(steps);
+  say('Идёт запись всей ленты. Не сворачивай окно');
+}
+
+function finishExport() {
+  const rec = recorder;
+  recorder = null;    // чтобы stop() не посчитал это отменой
+  rec.stop();
+  stop();
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && recorder) stop();
+});
+
+async function saveFile() {
+  try {
+    if (inArtifact) {
+      if (!artifactDownloads) throw new Error('здесь скачивание недоступно');
+      await artifactDownloads.save({ filename: lastFile.name, data: lastFile.blob });
+    } else {
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(lastFile.blob);
+      link.download = lastFile.name;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+    }
+    say('Готово: ' + lastFile.name);
+  } catch (e) {
+    say('Не удалось скачать: ' + (e.message || e.code));
+  }
+}
+
+// WAV: заголовок 44 байта и затем звук без сжатия
+function toWav(buffer) {
+  const channels = buffer.numberOfChannels, rate = buffer.sampleRate;
+  const size = buffer.length * channels * 2;
+  const view = new DataView(new ArrayBuffer(44 + size));
+  const text = (pos, str) => [...str].forEach((c, i) => view.setUint8(pos + i, c.charCodeAt(0)));
+  text(0, 'RIFF'); view.setUint32(4, 36 + size, true);
+  text(8, 'WAVEfmt '); view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true); view.setUint16(22, channels, true);
+  view.setUint32(24, rate, true); view.setUint32(28, rate * channels * 2, true);
+  view.setUint16(32, channels * 2, true); view.setUint16(34, 16, true);
+  text(36, 'data'); view.setUint32(40, size, true);
+  const data = Array.from({ length: channels }, (_, c) => buffer.getChannelData(c));
+  let pos = 44;
+  for (let i = 0; i < buffer.length; i++) {
+    for (let c = 0; c < channels; c++, pos += 2) {
+      view.setInt16(pos, Math.max(-1, Math.min(1, data[c][i])) * 32767, true);
+    }
+  }
+  return new Blob([view], { type: 'audio/wav' });
+}
+
+$('exportBtn').addEventListener('click', () => {
+  if (m4aType) startExport('m4a');
+  else $('fallback').hidden = false;
+});
+$('wavBtn').addEventListener('click', () => startExport('wav'));
+$('webmBtn').addEventListener('click', () => startExport('webm'));
+$('againBtn').addEventListener('click', saveFile);
+
+// ===== Сохранение и загрузка проекта =====
+const STORE = 'shizaloops-project';
+const FIELDS = ['type','sample','at','base','cutA','cutB','flip','takes','reps','sideSrc','volume','pan','mute','solo','steps','wave','a','d','s','r',
+                'rev','dtime','dmix','low','mid','high','ftype','lp','hp',
+                'cth','crat','catt','crel',
+                'eqOn','compOn','revOn','delayOn','filterOn',
+                'chain','crushOn','stereoOn','bits','down','speed','width','semi','tune','ampGain','ampTone','ampLevel','drive','dblMix','dblTime','ceil','revTone','pitchOn','tuneOn','tuneKey','tuneMin','ampOn','satOn','dblOn','limitOn','glide','ampType','ppTime','ppMix','tsLen','tsEvery','pingOn','tapeOn','sideAmt'];
+
+function packTrack(t) {
+  const copy = { number: t.number, name: t.name, freq: t.freq };
+  FIELDS.forEach(f => copy[f] = t[f]);
+  copy.steps = [...t.steps];
+  copy.notes = [...t.notes];
+  return JSON.parse(JSON.stringify(copy));
+}
+function fillTrack(t, saved) {
+  const clean = newTrack(t.number);
+  ['name', 'freq', ...FIELDS].forEach(f => t[f] = saved[f] !== undefined ? saved[f] : clean[f]);
+  t.name = t.name.replace(/^Ударные(?= \d+$)/, 'Драмка');
+  const on = saved.steps || [];
+  t.steps = new Set(typeof on[0] === 'boolean' ? on.flatMap((v, n) => v ? [n] : []) : on);
+  t.notes = new Map((saved.notes || []).map(n => Array.isArray(n) ? n : [n, 1]));
+  return t;
+}
+const snapshot = () => JSON.stringify({
+  bpm: bpmSlider.value, master: masterSlider.value, length: steps,
+  loop: [loopOn, loopStart, loopEnd, 'bars'], key: songKey, bus: packTrack(bus), tracks: tracks.map(packTrack)
+});
+function restore(data) {
+  const left = [$('seqView').scrollLeft, $('rollView').scrollLeft];
+  setBpm(Number(data.bpm));
+  masterSlider.value = data.master;
+  $('masterValue').textContent = data.master + '%';
+  if (audio) master.gain.value = data.master / 100;
+  steps = data.length || 16;
+  songKey = data.key || '';
+  $('keySel').value = songKey;
+  const busRoom = bus.rev;
+  fillTrack(bus, data.bus || {});
+  bus.name = 'Мастер';
+  if (bus.fx) { if (busRoom !== bus.rev) bus.fx.reverb.buffer = makeRoom(bus.rev); applyFx(bus); }
+  const saved = data.loop || [false, 1, 4, 'bars'];
+  [loopOn, loopStart, loopEnd] = saved;
+  if (!saved[3]) { loopStart = Math.floor((saved[1] - 1) / 4) + 1; loopEnd = Math.ceil(saved[2] / 4); }   // старые проекты: в шагах
+
+  const old = new Map(tracks.map(t => [t.number, t]));
+  const next = data.tracks.map((saved, i) => {
+    const number = saved.number || i + 1;
+    const t = old.get(number) || newTrack(number);
+    old.delete(number);
+    const room = t.rev;
+    fillTrack(t, saved);
+    if (!saved.chain) t.chain = ['eq', 'filter', 'comp', 'delay', 'rev'];   // старые проекты
+    if (!saved.base) t.base = Number(data.bpm);
+    if (t.fx && room !== t.rev) t.fx.reverb.buffer = makeRoom(t.rev);
+    return t;
+  });
+  old.forEach(destroyTrack);
+  tracks.length = 0;
+  tracks.push(...next);
+  if (audio) tracks.forEach(t => t.fx ? applyFx(t) : setupTrack(t));
+  selected.clear();
+  syncLoop();
+  render();
+  $('seqView').scrollLeft = left[0];
+  $('rollView').scrollLeft = left[1];
+}
+$('saveBtn').addEventListener('click', () => {
+  try {
+    dropOldSamples();
+    localStorage.setItem(STORE, snapshot());
+    say(saveSamples() ? 'Проект сохранён' : 'Сохранено, но большой звук не поместился');
+  }
+  catch (e) { say('Браузер не дал сохранить проект'); }
+});
+$('loadBtn').addEventListener('click', () => {
+  let data;
+  try { data = JSON.parse(localStorage.getItem(STORE)); }
+  catch (e) { return say('Не удалось прочитать проект'); }
+  if (!data) return say('Сохранённого проекта пока нет');
+  if (timer) stop();
+  restore(data);
+  say('Проект загружен');
+  loadSamples();
+});
+
+$('newBtn').addEventListener('click', () => {
+  if (timer) stop();
+  restore({ bpm: 120, master: 60, length: 64, tracks: [packTrack(newTrack(1))] });
+  say('Новый проект. Вернуть прежний: ←');
+});
+
+// ===== Меню =====
+$('menuBtn').addEventListener('click', e => { e.stopPropagation(); $('menu').hidden = !$('menu').hidden; });
+document.addEventListener('click', () => $('menu').hidden = true);
+
+// ===== Луп =====
+function loopRange() {   // [первый шаг, шаг после последнего], счёт с нуля
+  const from = (Math.min(loopStart, Math.ceil(steps / 4)) - 1) * 4;
+  return [from, Math.max(from + 4, Math.min(loopEnd * 4, steps))];
+}
+function syncLoop() {
+  const [from, to] = loopRange(), root = document.documentElement;
+  $('loopBtn').setAttribute('aria-pressed', loopOn);
+  $('loopStart').value = from / 4 + 1;
+  $('loopEnd').value = Math.ceil(to / 4);
+  root.classList.toggle('looping', loopOn);
+  root.style.setProperty('--ls', from);
+  root.style.setProperty('--ll', to - from);
+}
+$('loopBtn').addEventListener('click', () => {
+  loopOn = !loopOn;
+  if (timer && !recorder) stepsLeft = loopOn ? Infinity : Math.max(0, steps - nextStep);
+  syncLoop();
+});
+['loopStart', 'loopEnd'].forEach(id => $(id).addEventListener('change', () => {
+  const value = Math.min(Math.ceil(steps / 4), Math.max(1, Math.round(Number($(id).value)) || 1));
+  if (id === 'loopStart') { loopStart = value; loopEnd = Math.max(loopEnd, value); }
+  else { loopEnd = value; loopStart = Math.min(loopStart, value); }
+  syncLoop();
+}));
+
+// ===== Копирование нот и дорожек =====
+const info = text => $('editInfo').textContent = text;
+function showCursor() { nums.forEach((n, i) => n.classList.toggle('cursor', i === cursor)); }
+function copyNotes() {
+  if (!selected.size) { info('Сначала нажми «Выбрать» и отметь ноты'); return null; }
+  const list = [...selected].map(key => [...key.split(':').map(Number), current.notes.get(key)]);
+  const first = Math.min(...list.map(n => n[1]));
+  clipboard = list.map(([midi, step, length]) => [midi, step - first, length]);
+  info('Скопировано нот: ' + clipboard.length);
+  return first + Math.max(...clipboard.map(n => n[1] + n[2]));   // шаг сразу после выбранного
+}
+function pasteNotes(at) {
+  if (!clipboard.length) return info('Буфер пуст');
+  if (at >= steps) return info('Нет места: увеличь длину');
+  selected.clear();
+  clipboard.forEach(([midi, offset, length]) => {
+    const step = at + offset;
+    if (step >= steps) return;
+    const size = Math.min(length, steps - step);
+    current.notes.forEach((len, key) => {   // убираем то, что мешает
+      const [m, start] = key.split(':').map(Number);
+      if (m === midi && step < start + len && start < step + size) current.notes.delete(key);
+    });
+    current.notes.set(midi + ':' + step, size);
+    selected.add(midi + ':' + step);
+  });
+  drawRoll();
+  info('Вставлено с шага ' + (at + 1));
+}
+$('selBtn').addEventListener('click', () => {
+  selecting = !selecting;
+  if (!selecting) selected.clear();
+  $('selBtn').setAttribute('aria-pressed', selecting);
+  drawRoll();
+});
+$('allBtn').addEventListener('click', () => {
+  if (!selecting) $('selBtn').click();
+  current.notes.forEach((len, key) => selected.add(key));
+  drawRoll();
+});
+$('copyBtn').addEventListener('click', copyNotes);
+$('pasteBtn').addEventListener('click', () => pasteNotes(timer && beat ? beat.step : cursor));
+$('dupBtn').addEventListener('click', () => { const end = copyNotes(); if (end !== null) pasteNotes(end); });
+$('delBtn').addEventListener('click', () => {
+  selected.forEach(key => current.notes.delete(key));
+  selected.clear();
+  drawRoll();
+});
+function duplicateTrack(t) {
+  const number = Math.max(0, ...tracks.map(x => x.number)) + 1;
+  const copy = fillTrack(newTrack(number), packTrack(t));
+  copy.name = (t.name + ' (копия)').slice(0, 34);
+  tracks.splice(tracks.indexOf(t) + 1, 0, copy);
+  if (audio) setupTrack(copy);
+  render();
+  say('Создана: ' + copy.name);
+}
+
+// ===== Ударные: звук делается из тона и шума =====
+const DRUMS = { 49: 'Крэш', 46: 'Опен', 42: 'Хэт', 39: 'Клэп', 45: 'Том', 37: 'Рим', 38: 'Снэр', 36: 'Кик' };
+const rowsOf = t => t.type === 'drum' ? [49, 46, 42, 39, 45, 37, 38, 36] : Array.from({ length: 73 }, (_, i) => 96 - i);
+let noise = null;
+function hit(t, source, filterType, frequency, time, length, level) {
+  const env = audio.createGain();
+  env.gain.setValueAtTime(level, time);
+  env.gain.exponentialRampToValueAtTime(0.001, time + length);
+  if (filterType) {
+    const filter = audio.createBiquadFilter();
+    filter.type = filterType;
+    filter.frequency.value = frequency;
+    source.connect(filter);
+    filter.connect(env);
+  } else source.connect(env);
+  env.connect(t.input);
+  source.start(time);
+  source.stop(time + length);
+  const voice = { osc: source, env };
+  voices.add(voice);
+  source.onended = () => { voices.delete(voice); env.disconnect(); };
+}
+function playDrum(t, midi, time) {
+  // тоновые: кик, том, римшот
+  const TONES = { 36: ['sine', 150, 40, 0.3, 1], 45: ['sine', 220, 90, 0.28, 0.9], 37: ['triangle', 1700, 1500, 0.04, 0.8] };
+  if (TONES[midi]) {
+    const [type, from, to, length, level] = TONES[midi];
+    const osc = audio.createOscillator();
+    osc.type = type;
+    osc.frequency.setValueAtTime(from, time);
+    osc.frequency.exponentialRampToValueAtTime(to, time + length * 0.5);
+    return hit(t, osc, null, 0, time, length, level);
+  }
+  if (!noise) {
+    noise = audio.createBuffer(1, audio.sampleRate * 2, audio.sampleRate);
+    const data = noise.getChannelData(0);
+    for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
+  }
+  // шумовые: [фильтр, частота, длина, громкость]
+  const burst = (type, frequency, delay, length, level) => {
+    const source = audio.createBufferSource();
+    source.buffer = noise;
+    hit(t, source, type, frequency, time + delay, length, level);
+  };
+  if (midi === 38) burst('highpass', 1200, 0, 0.18, 0.8);
+  if (midi === 42) burst('highpass', 7000, 0, 0.05, 0.6);
+  if (midi === 46) burst('highpass', 7000, 0, 0.35, 0.5);
+  if (midi === 49) burst('highpass', 4000, 0, 1.4, 0.5);
+  if (midi === 39) {   // хлопок = три быстрых щелчка и хвост
+    [0, 0.012, 0.024].forEach(delay => burst('bandpass', 1500, delay, 0.011, 1));
+    burst('bandpass', 1500, 0.036, 0.15, 0.9);
+  }
+}
+function previewDrum(midi) {
+  if (timer) return;
+  initAudio();
+  audio.resume();
+  playDrum(current, midi, audio.currentTime + 0.01);
+}
+
+// ===== Аудиодорожки =====
+const SAMPLE = 'shizaloops-sample-';
+const samples = new Map();   // id -> { buffer, data, peaks }
+let fresh = true;            // первый шаг после старта или прыжка
+const stepSeconds = () => 60 / Number(bpmSlider.value) / 4;
+
+function playClip(t, step, time) {
+  const clip = samples.get(t.sample);
+  if (!clip || step < t.at) return;
+  const buffer = t.flip ? reversed(clip) : clip.buffer;
+  const from = buffer.duration * t.cutA / 100, length = buffer.duration * (t.cutB - t.cutA) / 100;
+  const size = length * t.base / 15;                  // длина одного повтора в шагах
+  const n = Math.floor((step - t.at) / size);
+  if (n >= t.reps || !(fresh || Math.ceil(n * size) === step - t.at)) return;
+  const offset = (step - t.at - n * size) * 15 / t.base;
+  if (offset >= length) return;
+  const source = audio.createBufferSource(), env = audio.createGain();
+  source.buffer = buffer;
+  source.playbackRate.value = Number(bpmSlider.value) / t.base;
+  source.connect(env);
+  env.connect(t.input);
+  source.start(time, from + offset, length - offset);
+  const voice = { osc: source, env, clip: true, base: t.base };
+  voices.add(voice);
+  source.onended = () => { voices.delete(voice); env.disconnect(); };
+}
+async function makeClip(blob, data) {
+  const buffer = await audio.decodeAudioData(await blob.arrayBuffer());
+  const wave = buffer.getChannelData(0), size = Math.floor(wave.length / 80);
+  const peaks = Array.from({ length: 80 }, (_, k) => {
+    let max = 0;
+    for (let i = k * size; i < (k + 1) * size; i += 20) max = Math.max(max, Math.abs(wave[i]));
+    return Math.min(1, max);
+  });
+  return { buffer, data, peaks };
+}
+const readData = blob => new Promise((done, fail) => {
+  const reader = new FileReader();
+  reader.onload = () => done(reader.result);
+  reader.onerror = fail;
+  reader.readAsDataURL(blob);
+});
+async function addSound(blob, name) {
+  initAudio();
+  let clip;
+  try { clip = await makeClip(blob, await readData(blob)); }
+  catch (e) { return $('sheetInfo').textContent = 'Не удалось прочитать звук. Попробуй MP3 или WAV'; }
+  const id = 's' + Date.now();
+  samples.set(id, clip);
+  const needed = Math.ceil(clip.buffer.duration / stepSeconds() / 16) * 16;
+  if (needed > steps) steps = Math.min(512, needed);
+  const target = takeTarget;
+  takeTarget = null;
+  if (target) {
+    target.takes = [...takesOf(target), id];
+    target.sample = id;
+    closeSheet(); render(); drawTrim(); commit();
+    return;
+  }
+  addTrack('audio', { takes: [id], sample: id, name: name.slice(0, 24), base: Number(bpmSlider.value) });
+  if (needed > 512) say('Звук длиннее ленты: конец будет обрезан');
+}
+async function loadSamples() {
+  for (const t of tracks) {
+    for (const id of takesOf(t)) {
+    if (samples.has(id)) continue;
+    const data = imported[id] || localStorage.getItem(SAMPLE + id);
+    if (!data) { say('Звук дорожки «' + t.name + '» не был сохранён'); continue; }
+    initAudio();
+    const bytes = Uint8Array.from(atob(data.split(',')[1]), c => c.charCodeAt(0));
+    try { samples.set(id, await makeClip(new Blob([bytes]), data)); renderOverview(); }
+    catch (e) { say('Не удалось открыть звук: ' + t.name); }
+  }
+  }
+}
+function dropOldSamples() {
+  const used = new Set(tracks.flatMap(t => takesOf(t).map(id => SAMPLE + id)));
+  Object.keys(localStorage).filter(k => k.startsWith(SAMPLE) && !used.has(k)).forEach(k => localStorage.removeItem(k));
+}
+function saveSamples() {
+  let ok = true;
+  tracks.forEach(t => {
+    takesOf(t).forEach(id => {
+      const clip = samples.get(id);
+      if (clip) try { localStorage.setItem(SAMPLE + id, clip.data); } catch (e) { ok = false; }
+    });
+  });
+  return ok;
+}
+$('clipAt').addEventListener('change', () => {
+  current.at = Math.min(steps, Math.max(1, Math.round(Number($('clipAt').value)) || 1)) - 1;
+  $('clipAt').value = current.at + 1;
+});
+$('bpmInput').addEventListener('change', () => renderOverview());
+
+// ===== Шторка «+» и микрофон =====
+let mic = null;
+function drumName() {
+  const count = tracks.filter(x => x.type === 'drum').length;
+  return count ? 'Драмка ' + (count + 1) : 'Драмка';
+}
+function addTrack(type, extra = {}) {
+  const number = Math.max(0, ...tracks.map(x => x.number)) + 1;
+  const t = Object.assign(newTrack(number), { type }, type === 'drum' ? { name: drumName() } : {}, extra);
+  tracks.push(t);
+  if (audio) setupTrack(t);
+  current = t;
+  closeSheet();
+  render();
+  $('studio').scrollTop = $('studio').scrollHeight;
+  say('Добавлен: ' + t.name);
+  commit();
+  openEditor(t);
+}
+let sheetTimer = 0;
+function closeSheet() {
+  if (mic) { mic.cancelled = true; mic.stop(); mic = null; }
+  $('sheet').classList.add('closing');
+  clearTimeout(sheetTimer);
+  sheetTimer = setTimeout(() => { $('sheet').hidden = true; $('sheet').classList.remove('closing'); }, 250);
+  $('sheetInfo').textContent = '';
+  $('addMic').textContent = '🎤 Запись с микрофона';
+}
+async function toggleMic() {
+  const info = text => $('sheetInfo').textContent = text;
+  if (mic) { mic.stop(); mic = null; return info('Обрабатываю запись…'); }
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+    return info('Здесь микрофон не поддерживается. Нужен Chrome и страница, открытая безопасно');
+  }
+  if (timer) stop();
+  info('Жду разрешения на микрофон…');
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    if ($('sheet').hidden || $('sheet').classList.contains('closing')) return stream.getTracks().forEach(x => x.stop());
+    const rec = new MediaRecorder(stream), chunks = [];
+    rec.ondataavailable = e => chunks.push(e.data);
+    rec.onstop = () => {
+      stream.getTracks().forEach(x => x.stop());   // выключаем микрофон
+      if (!rec.cancelled) addSound(new Blob(chunks, { type: rec.mimeType }), 'Запись ' + new Date().toLocaleTimeString().slice(0, 5));
+    };
+    rec.start();
+    mic = rec;
+    $('addMic').textContent = '■ Остановить запись';
+    info('Идёт запись…');
+  } catch (e) {
+    info(e.name === 'NotAllowedError' ? 'Доступ к микрофону запрещён. Разреши его в настройках сайта'
+      : e.name === 'NotFoundError' ? 'Микрофон не найден' : 'Не удалось включить микрофон: ' + e.name);
+  }
+}
+$('addBtn').addEventListener('click', () => {
+  clearTimeout(sheetTimer);
+  $('sheet').classList.remove('closing');
+  $('sheet').hidden = false;
+});
+$('sheetClose').addEventListener('click', closeSheet);
+$('sheet').addEventListener('click', e => { if (e.target === $('sheet')) closeSheet(); });
+$('addDrum').addEventListener('click', () => addTrack('drum'));
+$('addMidi').addEventListener('click', () => addTrack('midi'));
+$('addFile').addEventListener('click', () => $('fileInput').click());
+$('addMic').addEventListener('click', toggleMic);
+$('fileInput').addEventListener('change', () => {
+  const file = $('fileInput').files[0];
+  if (file) addSound(file, file.name.replace(/\.[^.]+$/, ''));
+  $('fileInput').value = '';
+});
+
+// ===== Тональность, пресеты лупа, обрезка =====
+function inKey(midi) {
+  if (!songKey) return true;
+  const [root, mode] = songKey.split(':').map(Number);
+  return (mode ? [0, 2, 3, 5, 7, 8, 10] : [0, 2, 4, 5, 7, 9, 11]).includes((midi - root + 120) % 12);
+}
+add($('keySel'), 'option', '', 'Тональность: любая').value = '';
+['major', 'minor'].forEach((mode, m) => NAMES.forEach((name, i) => add($('keySel'), 'option', '', name + ' ' + mode).value = i + ':' + m));
+$('keySel').addEventListener('change', () => { songKey = $('keySel').value; renderRoll(); selectTrack(current); showHead(); });
+document.querySelectorAll('[data-bars]').forEach(b => b.addEventListener('click', () => {
+  const bars = Number(b.dataset.bars);
+  loopStart = bars ? Math.floor(Math.min(headStep, steps - 1) / 16) * 16 + 1 : 1;
+  loopEnd = bars ? Math.min(steps, loopStart + bars * 16 - 1) : steps;
+  loopOn = true;
+  if (timer && !recorder) stepsLeft = Infinity;
+  syncLoop();
+}));
+function drawTrim() {
+  if (current.type !== 'audio') return;
+  const clip = samples.get(current.sample), box = $('clipWave');
+  box.textContent = '';
+  if (clip) (current.flip ? [...clip.peaks].reverse() : clip.peaks).forEach((peak, k) => {
+    const pos = (k + 0.5) * 100 / clip.peaks.length;
+    add(box, 'i', pos < current.cutA || pos > current.cutB ? 'cut' : '').style.height = (3 + peak * 57) + 'px';
+  });
+  ['cutA', 'cutB'].forEach(key => {
+    $(key).value = current[key];
+    $(key).nextElementSibling.textContent = clip ? (clip.buffer.duration * current[key] / 100).toFixed(1) + ' с' : '';
+  });
+}
+['cutA', 'cutB'].forEach(key => $(key).addEventListener('input', () => {
+  const value = Number($(key).value);
+  current[key] = key === 'cutA' ? Math.min(value, current.cutB - 1) : Math.max(value, current.cutA + 1);
+  drawTrim();
+}));
+
+// ===== Корзина и окно ошибки =====
+const TRASH = '<svg viewBox="0 0 24 24" fill="none" stroke="#ff5c6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>';
+function trashButton(parent, label, action) {   // первое нажатие переспрашивает
+  const b = add(parent, 'button', 'trash');
+  b.innerHTML = TRASH;
+  b.setAttribute('aria-label', label);
+  b.addEventListener('click', () => {
+    if (b.classList.contains('sure')) return action();
+    b.classList.add('sure');
+    setTimeout(() => b.classList.remove('sure'), 2500);
+  });
+  return b;
+}
+
+// ===== Отмена и повтор: список JSON-снимков и номер текущего =====
+const past = [];
+let at = -1;
+function updateUndo() {
+  document.querySelectorAll('.undoBtn').forEach(b => b.disabled = at <= 0);
+  document.querySelectorAll('.redoBtn').forEach(b => b.disabled = at >= past.length - 1);
+}
+function commit() {
+  const state = snapshot();
+  if (state !== past[at]) {
+    past.splice(at + 1);
+    past.push(state);
+    if (past.length > 100) past.shift();
+    at = past.length - 1;
+  }
+  updateUndo();
+}
+function travel(direction) {
+  if (recorder) return;
+  commit();
+  if (!past[at + direction]) return;
+  at += direction;
+  restore(JSON.parse(past[at]));
+  past[at] = snapshot();
+  updateUndo();
+}
+document.querySelectorAll('.undoBtn').forEach(b => b.addEventListener('click', () => travel(-1)));
+document.querySelectorAll('.redoBtn').forEach(b => b.addEventListener('click', () => travel(1)));
+// после любого действия запоминаем новое состояние
+['click', 'change', 'pointerup', 'keyup'].forEach(type =>
+  document.addEventListener(type, () => setTimeout(commit, 0), true));
+
+// ===== Пресеты: звук синтезатора и эффекты (без нот) =====
+const PRESETS = 'shizaloops-presets';
+const PRESET_KEYS = FIELDS.slice(FIELDS.indexOf('wave'));
+
+function readPresets() {
+  try { return JSON.parse(localStorage.getItem(PRESETS)) || {}; }
+  catch (e) { return {}; }
+}
+function refreshPresetLists() {
+  const names = Object.keys(readPresets());
+  document.querySelectorAll('.presetBar select').forEach(list => {
+    list.textContent = '';
+    add(list, 'option', '', names.length ? 'Загрузить пресет…' : 'Пресетов пока нет').value = '';
+    names.forEach(n => add(list, 'option', '', n).value = n);
+  });
+}
+function presetBar(box, getTrack) {
+  const bar = add(box, 'div', 'presetBar');
+  const name = add(bar, 'input', '');
+  Object.assign(name, { type: 'text', placeholder: 'Название пресета', maxLength: 30 });
+  const save = add(bar, 'button', 'gray', 'Сохранить пресет');
+  const list = add(bar, 'select', '');
+  const info = add(bar, 'small', '');
+
+  save.addEventListener('click', () => {
+    const all = readPresets(), t = getTrack();
+    const title = name.value.trim() || 'Пресет ' + (Object.keys(all).length + 1);
+    all[title] = {};
+    PRESET_KEYS.forEach(k => all[title][k] = t[k]);
+    try { localStorage.setItem(PRESETS, JSON.stringify(all)); }
+    catch (e) { info.textContent = 'Браузер не дал сохранить'; return; }
+    name.value = '';
+    refreshPresetLists();
+    info.textContent = 'Сохранён: ' + title;
+  });
+
+  list.addEventListener('change', () => {
+    const preset = readPresets()[list.value], t = getTrack();
+    if (!preset) return;
+    ['eqOn','compOn','revOn','delayOn','filterOn'].forEach(k => t[k] = true);   // для старых пресетов
+    PRESET_KEYS.forEach(k => { if (preset[k] !== undefined) t[k] = preset[k]; });
+    applyFx(t);
+    if (t.fx) t.fx.reverb.buffer = makeRoom(t.rev);
+    selectTrack(current);
+    if ($('fxModal').hidden) refreshPresetLists(); else openFx(t);
+  });
+}
+
+syncLoop();
+render();
+showHead();
+refreshPresetLists();
+commit();
+
+$('settingsBtn').addEventListener('click', () => {
+  const open = $('settings').classList.toggle('open');
+  $('settingsBtn').textContent = open ? '∧' : '∨';
+  $('settingsBtn').setAttribute('aria-expanded', open);
+});
+
+$('status').textContent = 'Остановлено';
+
+// ===== Стартовое меню и файл проекта =====
+let imported = {};
+let started = false;
+function enterStudio(data) {
+  setTimeout(() => { $('start').hidden = true; $('busy').hidden = false; }, 200);
+  if (timer) stop();
+  setTimeout(() => {
+    try {
+      restore(data);
+      loadSamples();
+      past.length = 0;
+      at = -1;
+      commit();
+    } catch (e) { showError(e.message); }
+    $('busy').hidden = true;
+    fitHandle();
+    showHead();
+  started = true;
+  }, 1000);
+}
+const AUTO = 'shizaloops-auto';
+const storedProject = () => { try { return localStorage.getItem(AUTO) || localStorage.getItem(STORE); } catch (e) { return null; } };
+$('startLocal').hidden = !storedProject();
+$('startNew').addEventListener('click', () => enterStudio({ bpm: 120, master: 60, length: 64, tracks: [packTrack(newTrack(1))] }));
+$('startLocal').addEventListener('click', () => { initAudio(); enterStudio(JSON.parse(storedProject())); });
+$('startLoad').addEventListener('click', () => $('projectInput').click());
+$('fileOpenBtn').addEventListener('click', () => $('projectInput').click());
+$('projectInput').addEventListener('change', async () => {
+  const file = $('projectInput').files[0];
+  $('projectInput').value = '';
+  if (!file) return;
+  try {
+    const data = JSON.parse(await file.text());
+    if (!Array.isArray(data.tracks) || !data.tracks.length) throw new Error('нет дорожек');
+    imported = data.samples || {};
+    initAudio();
+    enterStudio(data);
+  } catch (e) {
+    $('startInfo').textContent = 'Это не файл проекта ShizaLoops';
+    say('Это не файл проекта ShizaLoops');
+  }
+});
+$('fileSaveBtn').addEventListener('click', () => {
+  const data = JSON.parse(snapshot());
+  data.samples = {};
+  tracks.forEach(t => {
+    takesOf(t).forEach(id => { const clip = samples.get(id); if (clip) data.samples[id] = clip.data; });
+  });
+  lastFile = { name: 'ShizaLoops-project.json', blob: new Blob([JSON.stringify(data)], { type: 'application/json' }) };
+  $('againBtn').disabled = false;
+  saveFile();
+});
+
+// ===== Звук заставки, клик по кнопкам, автосохранение =====
+addEventListener('pointerdown', () => {
+  try {
+    initAudio();
+    audio.resume();
+    [440, 523.25, 659.25].forEach((freq, i) => {
+      const osc = audio.createOscillator(), env = audio.createGain(), time = audio.currentTime + i * 0.12;
+      osc.frequency.value = freq;
+      env.gain.setValueAtTime(0.12, time);
+      env.gain.exponentialRampToValueAtTime(0.001, time + 0.6);
+      osc.connect(env); env.connect(audio.destination);
+      osc.start(time); osc.stop(time + 0.6);
+    });
+  } catch (e) { /* звук запрещён: пропускаем */ }
+}, { once: true });
+document.querySelectorAll('#start button').forEach(b => b.addEventListener('click', () => {
+  b.classList.add('pressed');
+  setTimeout(() => b.classList.remove('pressed'), 1200);
+}));
+let autoSaved = '';
+function autoSave() {
+  if (!started) return;
+  const state = snapshot();
+  if (state === autoSaved) return;
+  try { localStorage.setItem(AUTO, state); saveSamples(); autoSaved = state; }
+  catch (e) { say('Автосохранение не поместилось в память браузера'); }
+}
+setInterval(autoSave, 30000);
+addEventListener('pagehide', autoSave);
+document.addEventListener('visibilitychange', () => { if (document.hidden) autoSave(); });
+
+// ===== Реверс =====
+function reversed(clip) {
+  if (clip.back) return clip.back;
+  const from = clip.buffer;
+  clip.back = audio.createBuffer(from.numberOfChannels, from.length, from.sampleRate);
+  for (let c = 0; c < from.numberOfChannels; c++) clip.back.getChannelData(c).set(Float32Array.from(from.getChannelData(c)).reverse());
+  return clip.back;
+}
+function showFlip() { $('flipBtn').textContent = current.flip ? '⇄ Реверс: включён' : '⇄ Реверс'; }
+$('flipBtn').addEventListener('click', () => { current.flip = current.flip ? 0 : 1; showFlip(); drawTrim(); });
+
+// ===== Клавиши и пэды =====
+let recording = false;
+function playInput(midi) {
+  initAudio();
+  audio.resume();
+  if (current.type === 'drum') playDrum(current, midi, audio.currentTime);
+  else playNote(current, noteFreq(midi), audio.currentTime, 2);
+  if (!recording) return;
+  const step = Math.min(steps - 1, timer && beat ? beat.step : Math.floor(headStep));
+  current.notes.set(midi + ':' + step, 1);
+  if (!timer && current.type !== 'drum') headStep = Math.min(steps - 1, step + 1);
+  drawRoll();
+  showHead();
+}
+function setMode(keys) {
+  $('editor').classList.toggle('keys', keys);
+  const drum = current.type === 'drum';
+  $('keysTab').textContent = drum ? 'Драм-пад' : 'Клавиши';
+  $('gridTab').textContent = drum ? 'Драм-машина' : 'Пиано-ролл';
+  $('gridTab').setAttribute('aria-pressed', !keys);
+  $('keysTab').setAttribute('aria-pressed', keys);
+  if (!keys) return;
+  $('piano').textContent = '';
+  $('pads').textContent = '';
+  const press = (box, className, label, midi) => {
+    const b = add(box, 'button', className, label);
+    b.addEventListener('pointerdown', () => playInput(midi));
+    return b;
+  };
+  if (drum) rowsOf(current).forEach(midi => press($('pads'), '', DRUMS[midi], midi).style.setProperty('--color', current.color));
+  else {
+    for (let midi = 24; midi <= 96; midi++) {
+      const name = NAMES[midi % 12];
+      press($('piano'), name.includes('#') ? 'black' : '', '', midi).dataset.midi = midi;
+    }
+    paintKeys();
+    $('piano').scrollLeft = 21 * 44;
+  }
+}
+$('gridTab').addEventListener('click', () => { setMode(false); drawRoll(); });
+$('keysTab').addEventListener('click', () => setMode(true));
+$('recBtn').addEventListener('click', () => { recording = !recording; $('recBtn').setAttribute('aria-pressed', recording); });
+
+// открыть редактор: сразу показываем среднюю октаву
+const openPlain = openEditor;
+openEditor = (t, step) => {
+  openPlain(t, step);
+  setMode(false);
+  showFlip();
+  const middle = [...$('roll').querySelectorAll('.label')].find(el => el.textContent === 'C4');
+  if (middle) $('rollView').scrollTop = middle.offsetTop - $('rollView').clientHeight / 2;
+};
+
+// ===== Шаблоны битов: 16 шагов, повторяются по всей ленте =====
+const BEATS = {
+  'Трэп':     { 36: 'x......x..x.....', 39: '........x.......', 42: 'x.x.x.x.x.x.xxxx' },
+  'Бумбэп':   { 36: 'x......x..x.....', 38: '....x.......x...', 42: 'x.x.x.x.x.x.x.x.' },
+  'Поп-рок':  { 36: 'x.......x.x.....', 38: '....x.......x...', 42: 'x.x.x.x.x.x.x.x.' },
+  'Рок':      { 36: 'x.....x.x.......', 38: '....x.......x...', 49: 'x...............', 42: '..x.x.x.x.x.x.x.' },
+  'Хаус':     { 36: 'x...x...x...x...', 39: '....x.......x...', 46: '..x...x...x...x.' },
+  'Реггетон': { 36: 'x...x...x...x...', 38: '...x..x....x..x.', 42: 'x.x.x.x.x.x.x.x.' }
+};
+add($('drumTpl'), 'option', '', 'Шаблон бита…').value = '';
+Object.keys(BEATS).forEach(name => add($('drumTpl'), 'option', '', name).value = name);
+$('drumTpl').addEventListener('change', () => {
+  const beatMap = BEATS[$('drumTpl').value];
+  if (!beatMap) return;
+  current.notes.clear();
+  Object.entries(beatMap).forEach(([midi, row]) => {
+    for (let i = 0; i < steps; i++) if (row[i % 16] === 'x') current.notes.set(midi + ':' + i, 1);
+  });
+  $('drumTpl').value = '';
+  drawRoll();
+});
+
+// ===== Готовые звуки синтезатора =====
+const SOUNDS = {
+  'Saw': { wave: 'sawtooth', a: 5, d: 120, s: 70, r: 150 },
+  'Saw bass': { wave: 'sawtooth', a: 5, d: 180, s: 50, r: 100 },
+  'Sine': { wave: 'sine', a: 10, d: 100, s: 80, r: 150 },
+  'Sine Bass':  { wave: 'sine', a: 5, d: 200, s: 70, r: 150 },
+  '808':        { wave: 'sine', a: 1, d: 500, s: 40, r: 700, glide: 1 },
+  'Sub':        { wave: 'sine', a: 20, d: 100, s: 100, r: 100 },
+  'Sub Bass':   { wave: 'triangle', a: 10, d: 150, s: 90, r: 200 },
+  'Square':     { wave: 'square', a: 5, d: 120, s: 60, r: 100 },
+  'Hardcore Square': { wave: 'square', a: 1, d: 80, s: 90, r: 60, drive: 100 },
+  'Pluck':      { wave: 'sawtooth', a: 1, d: 150, s: 0, r: 120 },
+  'Pad':        { wave: 'sawtooth', a: 400, d: 300, s: 70, r: 900 }
+};
+add($('synthPreset'), 'option', '', 'Инструмент…').value = '';
+Object.keys(SOUNDS).forEach(name => add($('synthPreset'), 'option', '', name).value = name);
+$('synthPreset').addEventListener('change', () => {
+  const sound = SOUNDS[$('synthPreset').value];
+  if (!sound) return;
+  Object.assign(current, { glide: 0 }, sound);
+  if (sound.drive) { current.satOn = true; if (!current.chain.includes('sat')) current.chain = [...current.chain, 'sat']; }
+  $('synthPreset').value = '';
+  applyFx(current);
+  selectTrack(current);
+  playInput(36);
+});
+
+// ===== Уровень на мастере =====
+let analyser = null, clipUntil = 0, shown = 0;
+const samplesNow = new Float32Array(1024);
+function meter(time) {
+  requestAnimationFrame(meter);
+  const bar = document.querySelector('.meter i');
+  if (!audio || !master || !bar) return;
+  if (!analyser) { analyser = audio.createAnalyser(); analyser.fftSize = 1024; master.connect(analyser); }
+  analyser.getFloatTimeDomainData(samplesNow);
+  let peak = 0;
+  samplesNow.forEach(v => peak = Math.max(peak, Math.abs(v)));
+  const db = 20 * Math.log10(peak || 0.0001);
+  const level = db > -3 ? 70 + (db + 3) / 9 * 30 : (db + 42) / 39 * 70;
+  shown = Math.max(Math.min(100, level), shown - 1.2, 0);   // растёт сразу, падает плавно
+  bar.style.width = 100 - shown + '%';
+  if (db >= -3) clipUntil = time + 1000;
+  document.querySelector('.clipLamp').classList.toggle('on', time < clipUntil);
+}
+requestAnimationFrame(meter);
+
+// ===== Подсказки к эффектам =====
+const HINTS = {
+  eq: ['Меняет громкость низких, средних и высоких частот.', { low: 'Бас и гул.', mid: 'Тело звука и голос.', high: 'Яркость и воздух.' }],
+  filter: ['Срезает лишние частоты.', { cut: 'Граница: Low-pass режет всё выше неё, High-pass всё ниже.' }],
+  comp: ['Сглаживает разницу между громким и тихим.', { cth: 'Выше этого уровня звук прижимается.', crat: 'Насколько сильно прижимать.', catt: 'Как быстро начинает.', crel: 'Как быстро отпускает.' }],
+  rev: ['Эхо помещения.', { rev: 'Сколько эха и какой длины.', revTone: 'Меньше значение — глуше хвост.' }],
+  delay: ['Повторяет звук эхом.', { dtime: 'Пауза между повторами.', dmix: 'Громкость повторов.' }],
+  crush: ['Делает звук зернистым, как в старых приставках.', { bits: 'Меньше бит — грязнее.', down: 'Больше — глуше и грубее.' }],
+  stereo: ['Расширяет звук и качает его между ушами.', { speed: 'Как быстро качает.', width: 'Насколько широко.' }],
+  tune: ['Подтягивает высоту голоса к нотам гаммы.', { tune: '100% — жёстко, меньше — мягче.' }],
+  pitch: ['Меняет высоту звука.', { semi: 'На сколько полутонов выше или ниже.' }],
+  amp: ['Гитарный усилитель.', { ampGain: 'Сила перегруза.', ampTone: 'Яркость.', ampLevel: 'Громкость на выходе.' }],
+  sat: ['Мягкий тёплый перегруз.', { drive: 'Сила окраса.' }],
+  dbl: ['Двойник звука: делает его гуще.', { dblMix: 'Громкость копий.', dblTime: 'Задержка копий.' }],
+  limit: ['Не даёт звуку стать громче порога.', { ceil: 'Потолок громкости.' }],
+  ping: ['Эхо прыгает слева направо.', { ppTime: 'Пауза между прыжками.', ppMix: 'Громкость эха.' }],
+  tape: ['Звук тормозит, как остановленная кассета.', { tsLen: 'Сколько длится торможение.', tsEvery: 'Как часто повторяется.' }]
+};
+
+// ===== Дубли, повторы, перенос клипов =====
+let takeTarget = null, clipDragged = false;
+function takesOf(t) { return t.takes.length ? t.takes : t.sample ? [t.sample] : []; }
+const drawTrimPlain = drawTrim;
+drawTrim = () => {
+  drawTrimPlain();
+  if (current.type !== 'audio') return;
+  $('takes').textContent = '';
+  takesOf(current).forEach((id, i) => {
+    const b = add($('takes'), 'button', 'gray', 'Дубль ' + (i + 1));
+    b.setAttribute('aria-pressed', id === current.sample);
+    b.addEventListener('click', () => { current.takes = takesOf(current); current.sample = id; drawTrim(); });
+  });
+  $('reps').value = current.reps;
+  $('reps').nextElementSibling.textContent = '×' + current.reps;
+};
+$('reps').addEventListener('input', () => { current.reps = Number($('reps').value); drawTrim(); });
+$('takeMic').addEventListener('click', () => { takeTarget = current; $('sheet').classList.remove('closing'); $('sheet').hidden = false; toggleMic(); });
+$('takeFile').addEventListener('click', () => { takeTarget = current; $('fileInput').click(); });
+['addBtn', 'sheetClose'].forEach(id => $(id).addEventListener('click', () => takeTarget = null));
+
+const toast = add(document.body, 'div', '');
+toast.id = 'toast';
+toast.hidden = true;
+let toastTimer = 0;
+function showToast(text) {
+  toast.textContent = text;
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.hidden = true, 3500);
+}
+function startClipDrag(e, t, grip) {
+  const x = e.clientX, y = e.clientY;
+  let moved = false;
+  grip.setPointerCapture(e.pointerId);
+  grip.onpointermove = ev => {
+    moved = moved || Math.hypot(ev.clientX - x, ev.clientY - y) > 8;
+    if (!moved) return;
+    grip.parentElement.style.overflow = 'visible';
+    grip.style.transform = `translate(${ev.clientX - x}px, ${ev.clientY - y}px)`;
+  };
+  grip.onpointerup = ev => {
+    grip.onpointermove = grip.onpointerup = null;
+    if (!moved) return;
+    clipDragged = true;
+    setTimeout(() => clipDragged = false, 300);
+    const index = [...document.querySelectorAll('.laneRow')].findIndex(l => { const r = l.getBoundingClientRect(); return ev.clientY >= r.top && ev.clientY <= r.bottom; });
+    const target = tracks[index] || t;
+    const at = Math.min(steps - 1, Math.max(0, t.at + Math.round((ev.clientX - x) / stepWidth)));
+    if (target !== t && target.type !== 'audio') {
+      errorModal('Ошибка №67: нельзя перенести аудио на MIDI-дорожку');
+      return renderOverview();
+    }
+    if (target !== t) {   // на другой аудиодорожке клип становится её новым дублем
+      const id = t.sample;
+      target.takes = [...takesOf(target), id];
+      Object.assign(target, { sample: id, base: t.base, cutA: t.cutA, cutB: t.cutB, reps: t.reps, flip: t.flip });
+      t.takes = takesOf(t).filter(other => other !== id);
+      t.sample = t.takes[0] || '';
+    }
+    target.at = at;
+    renderOverview();
+  };
+}
+
+// ===== Сайдчейн =====
+function duck(source, step, time) {
+  const hit = source.type === 'drum' ? source.notes.has('36:' + step)
+    : source.type === 'audio' ? step === source.at
+    : source.steps.has(step) || [...source.notes.keys()].some(key => Number(key.split(':')[1]) === step);
+  if (!hit) return;
+  tracks.forEach(t => {
+    if (t.sideSrc !== source.number || t === source || !t.duck || !t.compOn || !t.chain.includes('comp')) return;
+    t.duck.gain.cancelScheduledValues(time);
+    t.duck.gain.setValueAtTime(1 - t.sideAmt / 100, time);
+    t.duck.gain.linearRampToValueAtTime(1, time + 0.22);
+  });
+}
+
+// ===== Выделение долгим нажатием =====
+const selBox = add(document.body, 'div', ''), selMenu = add(document.body, 'div', '');
+selBox.id = 'selBox';
+selMenu.id = 'selMenu';
+selBox.hidden = selMenu.hidden = true;
+let press = null;
+const inside = (el, box) => { const r = el.getBoundingClientRect(); return r.right > box.left && r.left < box.right && r.bottom > box.top && r.top < box.bottom; };
+function drawBox(x, y) {
+  Object.assign(selBox.style, { left: Math.min(x, press.x) + 'px', top: Math.min(y, press.y) + 'px', width: Math.max(24, Math.abs(x - press.x)) + 'px', height: Math.max(24, Math.abs(y - press.y)) + 'px' });
+}
+$('roll').addEventListener('pointerdown', e => {
+  if (!e.target.classList.contains('cell') || !e.isPrimary) return;
+  press = { x: e.clientX, y: e.clientY, on: false };
+  press.timer = setTimeout(() => {
+    press.on = true;
+    drag = null;
+    dragged = true;          // отпускание не должно поставить ноту
+    selMenu.hidden = true;
+    selBox.hidden = false;
+    drawBox(press.x, press.y);
+    if (navigator.vibrate) navigator.vibrate(20);
+  }, 450);
+});
+addEventListener('pointermove', e => {
+  if (!press) return;
+  if (press.on) drawBox(e.clientX, e.clientY);
+  else if (Math.hypot(e.clientX - press.x, e.clientY - press.y) > 8) { clearTimeout(press.timer); press = null; }
+});
+$('roll').addEventListener('touchmove', e => { if (press && press.on) e.preventDefault(); }, { passive: false });
+$('roll').addEventListener('contextmenu', e => e.preventDefault());
+const endPress = e => {
+  if (!press) return;
+  clearTimeout(press.timer);
+  if (press.on) {
+    const box = selBox.getBoundingClientRect();
+    selected.clear();
+    rollCells.forEach(({ cell, midi, step }) => {
+      const note = cell.classList.contains('on') && inside(cell, box) && noteAt(current, midi, step);
+      if (note) selected.add(note.key);
+    });
+    const first = rollCells.find(({ cell }) => inside(cell, box));
+    if (first) cursor = first.step;
+    drawRoll();
+    showCursor();
+    selBox.hidden = true;
+    showSelMenu(e.clientX, e.clientY);
+  }
+  press = null;
+};
+addEventListener('pointerup', endPress);
+addEventListener('pointercancel', endPress);
+function showSelMenu(x, y) {
+  selMenu.textContent = '';
+  const item = (icon, label, action) => {
+    const b = add(selMenu, 'button', 'gray');
+    b.innerHTML = icon;
+    b.setAttribute('aria-label', label);
+    b.addEventListener('click', () => { action(); selMenu.hidden = true; commit(); });
+  };
+  if (selected.size) {
+    item('<svg viewBox="0 0 24 24" fill="none" stroke="#00C2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 4H7a3 3 0 0 0-3 3v9"/></svg>', 'Копировать', copyNotes);
+    item(TRASH, 'Удалить', () => $('delBtn').click());
+    item('<svg viewBox="0 0 24 24" fill="none" stroke="#00C2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="10" height="10" rx="3"/><path d="M18 8v8M14 12h8"/></svg>', 'Дублировать', () => $('dupBtn').click());
+  }
+  if (clipboard.length) item('<svg viewBox="0 0 24 24" fill="none" stroke="#00C2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="16" rx="3"/><path d="M9 5V3h6v2M12 10v7M9 14l3 3 3-3"/></svg>', 'Вставить', () => pasteNotes(cursor));
+  item('<svg viewBox="0 0 24 24" fill="none" stroke="#00C2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>', 'Закрыть', () => { selected.clear(); drawRoll(); });
+  selMenu.style.left = Math.max(8, Math.min(x - 100, innerWidth - 250)) + 'px';
+  selMenu.style.top = Math.max(8, y - 70) + 'px';
+  selMenu.hidden = false;
+}
+$('backBtn').addEventListener('click', () => { selMenu.hidden = true; selected.clear(); });
+$('editInfo').textContent = 'Выделение: подержи палец на сетке и потяни';
+
+// ===== Щелчок кнопок стартового меню =====
+document.querySelectorAll('#start button').forEach(b => b.addEventListener('click', () => {
+  try {
+    initAudio();
+    audio.resume();
+    const osc = audio.createOscillator(), env = audio.createGain(), time = audio.currentTime;
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(1400, time);
+    osc.frequency.exponentialRampToValueAtTime(500, time + 0.07);
+    env.gain.setValueAtTime(0.25, time);
+    env.gain.exponentialRampToValueAtTime(0.001, time + 0.09);
+    osc.connect(env); env.connect(audio.destination);
+    osc.start(time); osc.stop(time + 0.1);
+  } catch (e) { /* без звука */ }
+}));
+
+function errorSound() {
+  try {
+    initAudio();
+    audio.resume();
+    [220, 165].forEach((freq, i) => {
+      const osc = audio.createOscillator(), env = audio.createGain(), time = audio.currentTime + i * 0.11;
+      osc.type = 'triangle';
+      osc.frequency.value = freq;
+      env.gain.setValueAtTime(0.3, time);
+      env.gain.exponentialRampToValueAtTime(0.001, time + 0.1);
+      osc.connect(env); env.connect(audio.destination);
+      osc.start(time); osc.stop(time + 0.11);
+    });
+  } catch (e) { /* без звука */ }
+}
+function errorModal(text) {
+  errorSound();
+  $('errorText').textContent = text;
+  $('errorModal').hidden = false;
+}
+$('errorClose').addEventListener('click', () => $('errorModal').hidden = true);
+$('errorModal').addEventListener('click', e => { if (e.target === $('errorModal')) $('errorModal').hidden = true; });
+
+// ===== Перестановка дорожек в микшере =====
+function liftCard(e, t, card, grip) {
+  e.preventDefault();
+  e.stopPropagation();   // чтобы не поехал сам микшер
+  const startY = e.clientY, panel = $('mixerPanel'), startScroll = panel.scrollTop;
+  let y = startY, frame = 0;
+  grip.setPointerCapture(e.pointerId);
+  card.classList.add('lifted');
+  const follow = () => {
+    const box = panel.getBoundingClientRect();
+    if (y > box.bottom - 70) panel.scrollTop += 8;
+    if (y < box.top + 70) panel.scrollTop -= 8;
+    card.style.transform = `translateY(${y - startY + panel.scrollTop - startScroll}px)`;
+    frame = requestAnimationFrame(follow);
+  };
+  follow();
+  grip.onpointermove = ev => y = ev.clientY;
+  grip.onpointerup = grip.onpointercancel = () => {
+    cancelAnimationFrame(frame);
+    grip.onpointermove = grip.onpointerup = grip.onpointercancel = null;
+    const index = tracks.filter(x => x !== t).filter(x => { const r = x.card.getBoundingClientRect(); return r.top + r.height / 2 < y; }).length;
+    tracks.splice(tracks.indexOf(t), 1);
+    tracks.splice(index, 0, t);
+    const top = panel.scrollTop;
+    render();
+    panel.scrollTop = top;
+    commit();
+  };
+}
+
+// ===== Перетаскивание и растягивание нот =====
+function startNoteDrag(e, cell, midi, step) {
+  dragged = false;
+  const note = noteAt(current, midi, step);
+  if (!note || !e.isPrimary) return;
+  const view = $('rollView'), rect = cell.getBoundingClientRect();
+  const resize = current.type !== 'drum' && step === note.start + note.length - 1 && e.clientX > rect.right - Math.min(16, rect.width / 2);
+  const group = selected.has(note.key);
+  const keys = group ? [...selected].filter(k => current.notes.has(k)) : [note.key];
+  const rows = rowsOf(current), rowHeight = rect.height + GAP;
+  const items = keys.map(k => { const [m, start] = k.split(':').map(Number); return { row: rows.indexOf(m), start, length: current.notes.get(k) }; });
+  const others = [...current.notes].filter(([k]) => !keys.includes(k));
+  const spot = (x, y) => { const box = $('roll').getBoundingClientRect(); return [(x - box.left) / (cellWidth + GAP), (y - box.top) / rowHeight]; };
+  const [startCol, startRow] = spot(e.clientX, e.clientY);
+  const limit = (v, low, high) => Math.min(high, Math.max(low, v));
+  let x = e.clientX, y = e.clientY, last = '';
+  const state = drag = {};
+  cell.setPointerCapture(e.pointerId);
+  const tick = () => {
+    if (drag !== state) return;
+    requestAnimationFrame(tick);
+    if (!dragged) return;
+    const box = view.getBoundingClientRect();
+    if (x > box.right - 30) view.scrollLeft += 8;
+    if (x < box.left + LABEL + 30) view.scrollLeft -= 8;
+    if (!resize && y > box.bottom - 30) view.scrollTop += 6;
+    if (!resize && y < box.top + 40) view.scrollTop -= 6;
+    const [col, row] = spot(x, y);
+    const dStep = limit(Math.round(col - startCol), resize ? -steps : -Math.min(...items.map(n => n.start)), resize ? steps : steps - 1 - Math.max(...items.map(n => n.start)));
+    const dRow = resize ? 0 : limit(Math.round(row - startRow), -Math.min(...items.map(n => n.row)), rows.length - 1 - Math.max(...items.map(n => n.row)));
+    if (last === dStep + ':' + dRow) return;
+    last = dStep + ':' + dRow;
+    current.notes = new Map(others);
+    if (group) selected.clear();
+    items.forEach(n => {
+      const start = resize ? n.start : n.start + dStep;
+      const key = rows[n.row + dRow] + ':' + start;
+      current.notes.set(key, resize ? limit(n.length + dStep, 1, steps - n.start) : Math.min(n.length, steps - start));
+      if (group) selected.add(key);
+    });
+    drawRoll();
+  };
+  cell.onpointermove = ev => {
+    x = ev.clientX;
+    y = ev.clientY;
+    if (Math.hypot(x - e.clientX, y - e.clientY) > 8) dragged = true;
+  };
+  cell.onpointerup = cell.onpointercancel = () => {
+    cell.onpointermove = cell.onpointerup = cell.onpointercancel = null;
+    if (drag === state) drag = null;
+  };
+  tick();
+}
+// рамка выделения у края тоже прокручивает сетку
+setInterval(() => {
+  if (!press || !press.on) return;
+  const view = $('rollView'), box = view.getBoundingClientRect(), r = selBox.getBoundingClientRect();
+  const x = press.lastX, before = view.scrollLeft;
+  if (x > box.right - 30) view.scrollLeft += 10;
+  if (x < box.left + LABEL + 30) view.scrollLeft -= 10;
+  if (view.scrollLeft === before) return;
+  press.x -= view.scrollLeft - before;
+  drawBox(x, press.lastY);
+}, 30);
+addEventListener('pointermove', e => { if (press) { press.lastX = e.clientX; press.lastY = e.clientY; } });
+
+// ===== Мои инструменты, готовые звуки и мелодии =====
+const MELODIES = {
+  'Ночь': '60:2 63:2 67:2 70:2 68:4 67:2 63:2',
+  'Марш': '48:2 48:2 55:2 55:2 57:2 57:2 55:4',
+  'Туман': '83@0:5 87@4:5 85@8:5 83@12:4 78@15:1 87@16:1 87@18:2 87@22:3 85@24:3 82@26:3 85@28:3 83@30:3 82@32:5 87@36:5 85@40:5 83@44:4 80@47:1 87@48:1 85@49:1 87@50:2 87@54:3 85@56:3 83@58:3 82@60:3 83@62:2 83@64:5 87@68:5 85@72:5 83@76:4 78@79:1 87@80:1 87@82:2 87@86:3 85@88:3 82@90:3 85@92:3 83@94:3 82@96:5 87@100:5 85@104:5 83@108:4 80@111:1 87@112:1 85@113:1 87@114:2 87@118:3 85@120:3 83@122:3 82@124:3 83@126:2'
+};
+const BUILTIN = ['Saw', 'Saw bass', '808', 'Sine', 'Sine Bass', 'Sub', 'Sub Bass', 'Square', 'Hardcore Square', 'Pad', 'Pluck'];
+const box = add($('synth'), 'div', 'inst-box');
+const nameInput = add(box, 'input', '');
+Object.assign(nameInput, { type: 'text', placeholder: 'Название инструмента', maxLength: 30 });
+const saveButton = add(box, 'button', 'gray', 'Сохранить инструмент');
+const readyButton = add(box, 'button', 'gray', 'Готовые инструменты');
+const readyList = add(box, 'div', 'chips');
+readyList.hidden = true;
+const mine = add(box, 'select', '');
+const removeButton = add(box, 'button', 'gray wideTrash');
+removeButton.innerHTML = TRASH + 'Удалить инструмент';
+const tunesButton = add(box, 'button', 'gray', 'Готовые мелодии');
+const tunes = add(box, 'div', 'chips');
+tunes.hidden = true;
+let chosen = '';   // последний выбранный инструмент
+function fillMine() {
+  mine.textContent = '';
+  add(mine, 'option', '', 'Мои инструменты…').value = '';
+  Object.keys(readPresets()).forEach(n => add(mine, 'option', '', n).value = n);
+}
+fillMine();
+BUILTIN.forEach(name => {
+  const b = add(readyList, 'button', 'gray', name);
+  b.addEventListener('click', () => {
+    chosen = name;
+    [...readyList.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('synthPreset').value = name;
+    $('synthPreset').dispatchEvent(new Event('change'));
+  });
+});
+readyButton.addEventListener('click', () => readyList.hidden = !readyList.hidden);
+tunesButton.addEventListener('click', () => tunes.hidden = !tunes.hidden);
+mine.addEventListener('change', () => {
+  const preset = readPresets()[mine.value];
+  if (!preset) return;
+  chosen = mine.value;
+  PRESET_KEYS.forEach(k => { if (preset[k] !== undefined) current[k] = preset[k]; });
+  applyFx(current);
+  selectTrack(current);
+});
+saveButton.addEventListener('click', () => {
+  const all = readPresets();
+  const name = nameInput.value.trim() || 'Инструмент ' + (Object.keys(all).length + 1);
+  if (BUILTIN.includes(name)) return say('Это имя занято готовым инструментом');
+  all[name] = {};
+  PRESET_KEYS.forEach(k => all[name][k] = current[k]);
+  try { localStorage.setItem(PRESETS, JSON.stringify(all)); } catch (e) { return say('Браузер не дал сохранить'); }
+  nameInput.value = '';
+  chosen = name;
+  fillMine();
+  mine.value = name;
+});
+removeButton.addEventListener('click', () => {
+  if (BUILTIN.includes(chosen)) return errorModal('Ошибка №42: нельзя удалить готовый инструмент');
+  const all = readPresets();
+  if (!all[chosen]) return errorModal('Сначала выбери свой инструмент в списке «Мои инструменты»');
+  delete all[chosen];
+  try { localStorage.setItem(PRESETS, JSON.stringify(all)); } catch (e) { return; }
+  chosen = '';
+  fillMine();
+});
+Object.entries(MELODIES).forEach(([name, text]) => add(tunes, 'button', 'gray', name).addEventListener('click', () => {
+  const fixed = text.includes('@');   // ноты с точными местами: "нота@шаг:длина"
+  if (fixed && steps < 128) { steps = 128; syncLoop(); render(); }
+  current.notes.clear();
+  selected.clear();
+  let at = 0;
+  const list = text.split(' ').map(n => n.split(':').map(Number));
+  if (fixed) for (; at < steps; at += 128) text.split(' ').forEach(n => {
+    const [midi, start, length] = n.split(/[@:]/).map(Number);
+    if (at + start < steps) current.notes.set(midi + ':' + (at + start), Math.min(length, steps - at - start));
+  });
+  while (at < steps) list.forEach(([midi, length]) => {
+    if (at < steps) current.notes.set(midi + ':' + at, Math.min(length, steps - at));
+    at += length;
+  });
+  drawRoll();
+  $('rollView').scrollTop = (96 - parseInt(text)) * 34 - $('rollView').clientHeight / 2;
+}));
+
+// ===== Подсветка тональности на клавишах =====
+function paintKeys() {
+  [...$('piano').children].forEach(key => {
+    const midi = Number(key.dataset.midi), name = NAMES[midi % 12], label = name + (Math.floor(midi / 12) - 1);
+    key.textContent = '';
+    key.setAttribute('aria-label', label);
+    if (!songKey) { if (name === 'C') key.textContent = label; }
+    else if (inKey(midi)) key.textContent = label;
+    else add(key, 'i', 'dot');
+  });
+}
+$('keySel').addEventListener('change', paintKeys);
+
+// ===== Спиннер при открытии редактора =====
+const openWithoutSpinner = openEditor;
+openEditor = (t, step) => {
+  $('editBusy').hidden = false;
+  setTimeout(() => {   // даём спиннеру появиться до тяжёлой отрисовки сетки
+    openWithoutSpinner(t, step);
+    setTimeout(() => $('editBusy').hidden = true, 250);
+  }, 40);
+};
+</script>
+</body>
+</html>
